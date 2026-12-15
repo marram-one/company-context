@@ -1,46 +1,73 @@
 ---
-id: CO-09
-title: "Vientirajoitukset ja teknisten tietojen luovuttaminen"
-type: policy
-owner: "Vientipäällikkö"
-approved_by: "Toimitusjohtaja"
-version: 1.0
-status: approved
-effective: 2027-01-01
-review_by: 2027-07-01
-applies_to: all
-supersedes: 
-sources: [vientivalvontaohje-2026.pdf]
-confidentiality: restricted
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Policy                                  # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Vientivalvonta"                       # nimi, jolla ihmiset tiedoston tuntevat
+description: "Mitä teknisiä tietoja saa luovuttaa kenelle tahansa ja mitkä vaativat vientipäällikön tarkistuksen. Lue ennen kuin luovutat teknisiä tietoja asiakkaalle, jälleenmyyjälle tai alihankkijalle."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [vienti, tekniset tiedot, jälleenmyyjät]  # hakusanat, samat sanat kuin sanastossa
+status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-07-01                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+sources:                                      # mistä sisältö on koottu · /-alkuinen polku luetaan kansion juuresta
+  - resource: https://example.sharepoint.com/sites/vienti/vientivalvontaohje-2026.pdf
+    title: Vientivalvontaohje 2026
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:vientipaallikko"
+  at: 2026-12-12
+verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
+  - by: "human:toimitusjohtaja"
+    at: 2026-12-20
+
+id: CO-09                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Vientipäällikkö                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: all                               # oma kenttä · all tai lista toiminnoista
+confidentiality: restricted                   # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Mitä teknisiä tietoja saa luovuttaa ja kenelle. Esimerkki tiedostosta, jonka luottamuksellisuus on restricted.
+> **Mitä varten.** Osaa laitteista ja teknisistä tiedoista koskevat vientirajoitukset. Agentti ei tunnista niitä, ellei sille kerrota, ja se voi luovuttaa piirikaavion jälleenmyyjälle yhtä helposti kuin esitteen.
 >
-> **Kirjoita tähän:** Täytä vain, jos yritykseen sovelletaan vientirajoituksia tai muita luovutusrajoja. Muuten poista tiedosto ja sen rivi kartasta. Kirjaa, mitkä tiedot vaativat tarkistuksen ja kuka sen tekee.
+> **Mistä kootaan.** Vientivalvontaohje, tuotteiden luokittelu, jälleenmyyjäsopimukset ja pakoteluettelot. Tiedosto on rajattu (restricted), koska siinä voi olla tietoja, joita ei kerrota ulos.
 >
-> **Vastuuhenkilö:** Vientiasioista vastaava.
+> **Ketä kuullaan.** Vientipäällikkö, tuotekehitys ja tarvittaessa juristi.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Kirjataan vain rajoitetut tuotteet, mutta ei rajoitettuja tietoja. Rajoitus koskee usein tiettyjä teknisiä tietoja myös tuotteissa, joita saa myydä vapaasti.
+>
+> **Valmis, kun.** Jokainen tietoryhmä on luokiteltu (vapaa tai tarkistettava) ja agentin toiminta on kuvattu, kun tarkistettavaa tietoa pyydetään.
+>
+> *Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa se omallasi.*
 
-# Vientirajoitukset ja teknisten tietojen luovuttaminen
+# Vientivalvonta
 
-## Lyhyesti
-Osaa laitteista ja niiden teknisistä tiedoista koskevat vientirajoitukset. Yleiset tuotetiedot saa kertoa kenelle tahansa. Yksityiskohtaiset tekniset tiedot luovutetaan vasta, kun vientipäällikkö on tarkistanut vastaanottajan.
+## Periaate
+
+> **Ohje.** Mitä saa kertoa ja mikä vaatii tarkistuksen.
+
+Yleiset tuotetiedot saa kertoa kenelle tahansa. Yksityiskohtaiset tekniset tiedot luovutetaan vasta, kun vientipäällikkö on tarkistanut vastaanottajan.
 
 ## Saa kertoa kenelle tahansa
+
 - Esitteessä ja verkkosivulla julkaistut tekniset tiedot.
-- Käyttöohjeen asiakkaalle tarkoitetut osat.
+
+*Jatka tästä: käyttöohjeen asiakkaalle tarkoitetut osat, julkiset sertifikaatit.*
 
 ## Vaatii tarkistuksen ennen luovuttamista
+
+> **Ohje.** Tietoryhmät ja maat, joita rajoitus koskee. Hakasulkeissa olevat kohdat ovat paikkamerkkejä, jotka täytetään vientivalvontaohjeesta.
+
 - Piirikaaviot, laiteohjelmiston lähdekoodi ja sisäiset kalibrointiparametrit.
-- Mallien [rajoitetut mallit] tarkat suorituskykytiedot.
 - Mikä tahansa tekninen tieto, jota pyydetään maahan, joka on listalla [maaluettelo vientivalvontaohjeessa].
 
-## Mitä teet
-- Kerro pyytäjälle, että asia käsitellään ja vientipäällikkö ottaa yhteyttä.
-- Älä kerro, miksi tarkistus tehdään.
+*Jatka tästä: [rajoitettujen mallien] suorituskykytiedot.*
 
-## Kysy ihmiseltä, kun
-- Et ole varma, onko tieto julkinen.
+## Mitä agentti tekee
+
+- Kertoo pyytäjälle, että asia käsitellään ja vientipäällikkö ottaa yhteyttä.
+- Ei kerro, miksi tarkistus tehdään.
+
+## Ristiriidat ja avoimet kohdat
+
+- Jälleenmyyjäportaalin avustaja näyttää kalibrointiohjeen kokonaan, myös sisäiset parametrit. Rajaus pitää tehdä portaalin oikeuksiin. Päättäjä: vientipäällikkö.

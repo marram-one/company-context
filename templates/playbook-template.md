@@ -1,40 +1,64 @@
 ---
-id: FN-XX-00
-title: "[Toiminnon] pelikirja: [tehtävä]"
-type: playbook
-owner: "[Toiminnon vetäjä]"
-approved_by: "[Toiminnon vetäjä]"
-version: 0.1
-status: draft
-effective: 
-review_by: [VVVV-KK-PP]
-applies_to: [toiminto]
-supersedes: 
-sources: []
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+# Korvaa hakasulkeissa olevat arvot. Poista rivit, joita et tarvitse, paitsi type.
+
+type: Playbook                                # pakollinen · Policy, Playbook, Reference, Register, Guide, Example, Source, Decision
+title: "[Nimi, jolla ihmiset tiedoston tuntevat]"
+description: "[Yksi virke agentille: mitä tässä on ja milloin tämä luetaan.]"
+tags: [hakusana]                            # samat sanat kuin sanastossa
+status: draft                               # draft, kunnes vastuuhenkilö hyväksyy · sitten stable
+stale_after: VVVV-KK-PP                     # tarkista viimeistään tänä päivänä
+sources:                                    # mistä sisältö on koottu
+  - resource: "[verkko-osoite tai /-alkuinen polku kansion juuresta]"
+    title: "[Lähteen nimi]"
+generated:                                  # kuka kirjoitti tämän version
+  by: "human:[rooli]"
+  at: VVVV-KK-PP
+# verified lisätään, kun vastuuhenkilö hyväksyy:
+# verified:
+#   - by: "human:[rooli]"
+#     at: VVVV-KK-PP
+
+id: "[etuliite-numero]"                     # oma kenttä · etuliitteet: docs/header-fields.md
+owner: "[Vastuuhenkilö roolina]"            # oma kenttä
+version: "0.1"                              # oma kenttä
+effective: VVVV-KK-PP                       # oma kenttä · voimassa tästä päivästä
+applies_to: [toiminto]                       # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                   # oma kenttä · public, internal, confidential, restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Tyhjä pohja toiminnon pelikirjalle (03-functions).
+> **Mitä varten.** [Mitä työtä pelikirja kuvaa ja kuka sitä tekee: ihminen, agentti vai molemmat.]
 >
-> **Kirjoita tähän:** Kopioi pohja toiminnon kansioon ja täytä otsake. Kirjoita vain toiminnon oma tapa tehdä työ. Yrityksen yhteiset asiat, kuten hinnat, lupaukset ja äänensävy, luetaan yrityksen tasolta.
+> **Mistä kootaan.** [Nykyiset työohjeet, järjestelmän vaiheet ja kokeneimman tekijän tapa tehdä työ.]
 >
-> **Vastuuhenkilö:** Toiminnon vetäjä.
+> **Ketä kuullaan.** [Toiminnon vetäjä ja kaksi kokenutta tekijää. Pyydä heitä tekemään kolme oikeaa tapausta ääneen.]
+>
+> **Mikä menee yleensä pieleen.** [Pelikirjaan kopioidaan yrityksen tason säännöt. Viittaa niihin linkillä.]
 
-# [Toiminnon] pelikirja: [tehtävä]
+# [Toiminto]: [työ]
 
-## Lyhyesti
-[Mitä hyvä lopputulos on.]
+## Periaate
+
+> **Ohje.** Missä järjestyksessä asiat tärkeysjärjestyksessä tehdään.
 
 ## Kulku
-1. [Askel ja mistä tiedostosta tieto haetaan]
+
+> **Ohje.** Askeleet järjestyksessä. Jokainen askel kertoo, mistä tiedostosta tieto tulee ja mitä ei saa arvata.
+
+1. *Jatka tästä.*
 
 ## Tarkennukset yrityksen tasoon
-- [Mitä tämä toiminto tekee tarkemmin kuin yrityksen taso. Ei kumoa sitä.]
+
+> **Ohje.** Toiminnon omat tarkennukset. Ne eivät kumoa yrityksen tasoa. Jos tarvitset poikkeuksen, ylemmän tason vastuuhenkilö hyväksyy sen ja se kirjataan ylemmän tason tiedostoon.
 
 ## Esimerkit
-[Viittaus examples/-kansioon]
 
-## Kysy ihmiseltä, kun
-- [ ]
+> **Ohje.** Linkki esimerkkeihin, esimerkiksi examples/-kansioon.
+
+## Siirrä ihmiselle, kun
+
+*Jatka tästä.*
+
+## Ristiriidat ja avoimet kohdat

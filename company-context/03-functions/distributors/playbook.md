@@ -1,42 +1,68 @@
 ---
-id: FN-DI-01
-title: "Jälleenmyyjien pelikirja"
-type: playbook
-owner: "Vientipäällikkö"
-approved_by: "Vientipäällikkö"
-version: 1.0
-status: approved
-effective: 2027-01-01
-review_by: 2027-07-01
-applies_to: distributors
-supersedes: 
-sources: [jalleenmyyjasopimus-malli-2026.pdf]
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Playbook                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Jälleenmyyjien pelikirja"             # nimi, jolla ihmiset tiedoston tuntevat
+description: "Miten jälleenmyyjien kysymyksiin vastataan ja mitä tietoja heille saa antaa. Lue, kun kysyjä on jälleenmyyjä."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [jälleenmyyjät, vienti]                 # hakusanat, samat sanat kuin sanastossa
+status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-07-01                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+sources:                                      # mistä sisältö on koottu · /-alkuinen polku luetaan kansion juuresta
+  - resource: https://example.sharepoint.com/sites/vienti/jalleenmyyjasopimus-malli-2026.pdf
+    title: Jälleenmyyjäsopimuksen malli 2026
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:vientipaallikko"
+  at: 2026-12-15
+verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
+  - by: "human:vientipaallikko"
+    at: 2026-12-20
+
+id: FN-DI-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Vientipäällikkö                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: [distributors]                    # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Jälleenmyyjätuen pelikirja: miten jälleenmyyjiä tuetaan ja mitä niille saa luovuttaa.
+> **Mitä varten.** Jälleenmyyjä välittää tietomme omille asiakkailleen omalla kielellään. Jos jälleenmyyjä saa vanhan ohjeen, virhe monistuu monelle asiakkaalle ilman, että näemme sitä.
 >
-> **Kirjoita tähän:** Tukiprosessi ja se, mitkä kansion tiedostot jälleenmyyjät tai niiden agentit saavat lukea.
+> **Mistä kootaan.** Jälleenmyyjäsopimukset, jälleenmyyjäportaalin sisältö ja vientipäällikön sähköpostit jälleenmyyjille.
 >
-> **Vastuuhenkilö:** Vientipäällikkö tai jälleenmyyntiverkoston vetäjä.
+> **Ketä kuullaan.** Vientipäällikkö ja kaksi aktiivisinta jälleenmyyjää. Kysy jälleenmyyjiltä, mitä he kysyvät meiltä useimmin.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Unohdetaan, että jälleenmyyjällä voi olla vanha versio ohjeesta. Pelikirja kertoo, milloin muutoksesta kerrotaan erikseen.
+>
+> **Valmis, kun.** Kulku on kirjoitettu askelina ja rajat jälleenmyyjien asiakkaisiin on kirjattu.
+>
+> *Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa se omallasi.*
 
 # Jälleenmyyjien pelikirja
 
-## Lyhyesti
-Jälleenmyyjä tukee omia asiakkaitaan, ja me tuemme jälleenmyyjää. Jälleenmyyjä saa samat tuotetiedot kuin oma tuotetuki, paitsi export-control.md:n rajoittamat tiedot.
+## Periaate
+
+Jälleenmyyjä tukee omia asiakkaitaan, ja me tuemme jälleenmyyjää. Jälleenmyyjä saa samat tuotetiedot kuin oma tuotetuki lukuun ottamatta [vientivalvonnan](../../01-company/export-control.md) rajoittamia tietoja.
 
 ## Kulku
-1. Tunnista jälleenmyyjä ja sen maa. Jos maa on export-control.md:n listalla, siirrä vientipäällikölle.
-2. Vastaa vain voimassa olevan käyttöohjeen ja laiteohjelmiston julkaisutiedotteen perusteella.
+
+> **Ohje.** Askeleet järjestyksessä.
+
+1. Tunnista jälleenmyyjä ja sen maa. Jos maa on vientivalvonnan listalla, siirrä vientipäällikölle.
+2. Vastaa vain voimassa olevan käyttöohjeen ja laiteohjelmiston julkaisutiedotteen perusteella. Katso [lähdekartta](../customer-support/source-map.md).
 3. Jos ohje on muuttunut viimeisen kolmen kuukauden aikana, kerro muutoksesta erikseen, koska jälleenmyyjällä voi olla vanha versio.
-4. Jälleenmyyjähinnat ja -ehdot hoitaa vientipäällikkö.
+
+*Jatka tästä: koulutuspyynnöt, markkinointimateriaalit, varaosat.*
 
 ## Rajat
-- Älä anna jälleenmyyjän asiakkaalle suoraa lupausta. Lupaukset antaa jälleenmyyjä.
 
-## Kysy ihmiseltä, kun
+- Älä anna jälleenmyyjän asiakkaalle suoraa lupausta. Lupaukset antaa jälleenmyyjä.
+- Jälleenmyyjien hinnat ja ehdot hoitaa vientipäällikkö.
+
+## Siirrä ihmiselle, kun
+
 - Jälleenmyyjä pyytää teknisiä tietoja, joita ei ole julkaistu.
+
+*Jatka tästä.*

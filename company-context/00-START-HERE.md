@@ -1,70 +1,81 @@
 ---
-id: ROOT-01
-title: "Lue ensin"
-type: reference
-owner: "Kansion ylläpitäjä"
-approved_by: "Toimitusjohtaja"
-version: 1.0
-status: approved
-effective: 2027-01-01
-review_by: 2027-07-01
-applies_to: all
-supersedes: 
-sources: []
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Guide                                   # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Aloita tästä"                         # nimi, jolla ihmiset tiedoston tuntevat
+description: "Agentin ohje kansion lukemiseen: lukujärjestys, mikä on voimassa ristiriidassa, miten tiedoston tila luetaan ja rajat, jotka koskevat jokaista tehtävää. Lue ennen jokaista tehtävää."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [aloitus, lukujärjestys]                # hakusanat, samat sanat kuin sanastossa
+status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-06-15                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:kansion-yllapitaja"
+  at: 2027-03-10
+verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
+  - by: "human:toimitusjohtaja"
+    at: 2027-03-15
+
+id: ROOT-01                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: all                               # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Agentin ensimmäinen luettava tiedosto. Se kertoo lukujärjestyksen, sen, mikä ohje voittaa ristiriidassa, ja rajat, jotka koskevat jokaista tehtävää.
+> **Mitä varten.** Tämä on ainoa tiedosto, jonka jokainen agentti lukee aina. Se kertoo, miten muuta kansiota luetaan ja mitä tehdään, kun tiedostot ovat ristiriidassa.
 >
-> **Kirjoita tähän:** Kansion lukujärjestys, etusija ristiriidoissa, tiedostojen tilat ja se, mitä tehdään, kun tieto puuttuu. Pidä tiedosto alle sivun mittaisena, koska agentti lukee sen joka kerta.
+> **Mistä kootaan.** Kansion rakenne ja yrityksen tason säännöt. Tiedosto muuttuu harvoin.
 >
-> **Vastuuhenkilö:** Kansion ylläpitäjä. Muutokset hyväksyy toimitusjohtaja.
+> **Ketä kuullaan.** Kansion ylläpitäjä kirjoittaa, ja toimitusjohtaja hyväksyy, koska ristiriitasääntö on johdon päätös.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Tiedostoon kirjoitetaan sisältöä, joka kuuluu muihin tiedostoihin. Pidä tämä lyhyenä: agentti lukee sen joka kerta.
+>
+> **Valmis, kun.** Lukujärjestys, ristiriitasääntö, tilojen merkitys ja yhteiset rajat ovat yhdellä sivulla.
 
-# Lue ensin
+# Aloita tästä
 
-Tämä kansio on Esimerkkiyrityksen yhteinen konteksti agenteille. Lue tämä tiedosto ennen jokaista tehtävää.
+Tämä kansio on yrityksen yhteinen konteksti agenteille. Lue tämä tiedosto ennen jokaista tehtävää.
 
 ## Lukujärjestys
 
 1. Tämä tiedosto.
-2. `00-MAP.md`. Valitse sieltä tiedostot, joita tehtäväsi tarvitsee.
+2. [00-MAP.md](00-MAP.md). Valitse sieltä tiedostot, joita tehtäväsi tarvitsee.
 3. Vain kartassa mainitut tiedostot. Älä käytä muita tämän kansion tai yrityksen tiedostojaon tiedostoja, vaikka löytäisit ne.
 
-## Mikä voittaa ristiriidassa
+## Mikä on voimassa ristiriidassa
 
 - Oma työohjeesi ja ohjelmiston asetukset päättävät, mitä saat tehdä. Tämä kansio kertoo, mikä on totta.
-- Yrityksen taso (`01-company/`, `02-offering/`) voittaa toimintojen tason (`03-functions/`). Toiminto saa tarkentaa, mutta ei kumota.
-- Yrityksen hyväksytty tiedosto voittaa lähdeaineiston (`08-sources/`).
+- Yrityksen taso (`01-company/`, `02-offering/`) on voimassa ennen toimintojen tasoa (`03-functions/`). Toiminto saa tarkentaa, mutta ei kumota.
+- Hyväksytty tiedosto on voimassa ennen lähdeaineistoa (`08-sources/`).
 - Jos kaksi hyväksyttyä tiedostoa on ristiriidassa, älä valitse itse. Kerro ristiriidasta ihmiselle ja nimeä molemmat tiedostot.
 
-## Tiedostojen tila
+## Tiedoston tila
 
 Jokaisen tiedoston alussa on otsake. Katso siitä kenttä `status`.
 
 | status | Mitä teet |
 |---|---|
-| approved | Käytä. |
+| stable | Käytä. |
 | draft | Älä käytä, vaikka tiedosto on kansiossa. |
-| retired | Älä käytä. |
+| deprecated | Älä käytä. Käytä tiedostoa, joka on kentässä `superseded_by`. |
 
-Jos `review_by`-päivä on ohi, voit käyttää tiedostoa, mutta kerro vastauksessasi, että tieto voi olla vanhentunut. Jos tiedoston `confidentiality` on `restricted`, käytä sitä vain, jos työohjeesi sen sallii.
+Jos `stale_after`-päivä on ohi, voit käyttää tiedostoa, mutta kerro vastauksessasi, että tieto voi olla vanhentunut. Jos `verified`-kentän viimeisin päivä on aiempi kuin `generated`-kentän päivä, tiedostoa on muutettu hyväksynnän jälkeen. Kerro siitä vastauksessasi. Jos `confidentiality` on `restricted`, käytä tiedostoa vain, jos työohjeesi sen sallii.
 
 ## Rajat, jotka koskevat jokaista tehtävää
 
-- Lupaa vain sitä, minkä `01-company/promises.md` sallii.
-- Pysy `01-company/authority-limits.md`:n rajoissa.
-- Käsittele henkilötietoja vain `01-company/data-handling.md`:n mukaan.
-- Älä luovuta teknisiä tietoja, joita `01-company/export-control.md` rajoittaa, ilman tarkistusta.
-- "En tiedä" on hyväksytty vastaus. Siirrä asia ihmiselle `01-company/escalation.md`:n mukaan.
+- Lupaa vain sitä, minkä [promises.md](01-company/promises.md) sallii.
+- Pysy [valtuusrajojen](01-company/authority-limits.md) sisällä.
+- Käsittele henkilötietoja vain [tietojen käsittelyn](01-company/data-handling.md) mukaan.
+- Älä luovuta teknisiä tietoja, joita [vientivalvonta](01-company/export-control.md) rajoittaa, ilman tarkistusta.
+- "En tiedä" on hyväksytty vastaus. Siirrä asia ihmiselle [siirtosääntöjen](01-company/escalation.md) mukaan.
 - Älä lue kansiota `09-archive/`.
 
-## Täyttöohjeet
+## Ohjelaatikot ja ohjerivit
 
-Ohita tiedostojen alussa olevat Täyttöohje-laatikot. Ne on kirjoitettu ihmisille, jotka täyttävät kansiota.
+Ohita laatikot, jotka alkavat sanoilla "Ohje · poista tämä laatikko", ja rivit, jotka alkavat sanalla "Ohje.". Ne on kirjoitettu ihmisille, jotka täyttävät kansiota. Ohita myös merkinnät "Jatka tästä".
 
 ## Kun tieto puuttuu
 

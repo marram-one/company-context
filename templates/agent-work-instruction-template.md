@@ -1,34 +1,45 @@
 # [Agentin nimi] · työohje
 
-> **Täyttöohje** · Kopioi pohja agentin omaan ympäristöön ja täytä hakasulkeet. Työohje kertoo vain agentin oman tehtävän ja rajat, ja yhteinen tieto luetaan kansiosta. Vastuuhenkilö on se, jonka toiminnossa agentti tekee työtä, ja hän kirjoittaa ohjeen yhdessä rakentajan kanssa.
+> **Ohje · poista tämä laatikko, kun työohje on valmis**
+>
+> **Mitä varten.** Työohje kertoo vain agentin oman tehtävän ja rajat. Yhteinen tieto luetaan kansiosta.
+>
+> **Missä työohje on.** Tämä tiedosto **ei** ole kontekstikansiossa, eikä siinä ole OKF-otsaketta. Se kirjoitetaan sinne, mistä agentti lukee ohjeensa: skilliin, projektin ohjeeseen tai toimittajan järjestelmän asetuksiin. Sijainti merkitään kansion tiedostoon 00-AGENT-REGISTER.md.
+>
+> **Ketä kuullaan.** Vastuuhenkilö on se, jonka toiminnossa agentti tekee työtä. Hän kirjoittaa ohjeen yhdessä rakentajan kanssa.
+>
+> **Mikä menee yleensä pieleen.** Työohjeeseen kirjoitetaan hintoja, toimitusaikoja tai palvelukuvauksia. Ne vanhenevat, ja jokainen agentti saa niistä oman kopionsa. Jos työohjeessa on yksikin hinta, siirrä se kansioon.
 
-> Tämä tiedosto **ei** ole kontekstikansiossa. Se kirjoitetaan sinne, mistä agentti lukee ohjeensa: skilliin, projektin ohjeeseen tai toimittajan järjestelmän asetuksiin. Sen sijainti merkitään kansion tiedostoon 00-AGENT-REGISTER.md.
-
-Vastuuhenkilö: [nimi, rooli]
+Vastuuhenkilö: [rooli]
 Rakentaja: [kuka rakensi]
 Versio: [x.y] · Tarkistetaan: [päivä]
 
 ## Tehtävä
+
 [Mitä agentti tekee ja kuka tarkistaa tuotoksen.]
 
 ## Lue ennen jokaista tehtävää
+
 [polku]/company-context/00-START-HERE.md ja kartan mukaan:
 - [tiedostot, joita tehtävä tarvitsee]
 
 ## Et saa
+
 - [Rajat, jotka koskevat vain tätä agenttia]
 
 ## Siirrä ihmiselle, kun
+
 - [Tilanne ja kenelle]
 - Et ole varma. "En tiedä" on hyväksytty vastaus.
 
 ## Ristiriidat
+
 Jos ohjeet ovat ristiriidassa, noudata yrityksen tasoa ja kerro ristiriidasta [kenelle].
 
 ---
-Työohjeessa ei ole yhtään hintaa, toimitusaikaa eikä palvelukuvausta. Jos niitä tarvitaan, ne kuuluvat kansioon.
 
 ## Uuden agentin seitsemän kysymystä
+
 1. Mitä yhteisiä tiedostoja agentti lukee, ja lukeeko se ne kansiosta vai kopiona?
 2. Mitä se saa luvata, ja mitä se ei saa luvata?
 3. Milloin se siirtää asian ihmiselle, ja kenelle?

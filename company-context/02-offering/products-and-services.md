@@ -1,50 +1,86 @@
 ---
-id: OF-01
-title: "Tuotteet ja palvelut"
-type: reference
-owner: "Myyntijohtaja"
-approved_by: "Myyntijohtaja"
-version: 3.0
-status: approved
-effective: 2027-03-15
-review_by: 2027-06-15
-applies_to: all
-supersedes: OF-01 v2.2
-sources: [tuotekuvaukset-2027.pdf]
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Reference                               # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Tuotteet ja palvelut"                 # nimi, jolla ihmiset tiedoston tuntevat
+description: "Yrityksen mittalaitteet, ohjelmistot, pilvipalvelu ja palvelut sekä se, mitä yritys ei tee. Lue, kun asiakas kysyy tuotteesta tai kun valitset tuotetta tarjoukseen."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [tuotteet, mallit, palvelut, pilvipalvelu]  # hakusanat, samat sanat kuin sanastossa
+status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-06-15                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+sources:                                      # mistä sisältö on koottu · /-alkuinen polku luetaan kansion juuresta
+  - resource: https://example.sharepoint.com/sites/myynti/tuotekuvaukset-2027.pdf
+    title: Tuotekuvaukset 2027
+  - resource: /08-sources/index.md
+    title: Käyttöohjeet ja julkaisutiedotteet
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:myyntijohtaja"
+  at: 2027-03-10
+verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
+  - by: "human:myyntijohtaja"
+    at: 2027-03-15
+
+id: OF-01                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Myyntijohtaja, tekniset tiedot tuotepäällikkö  # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "3.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: all                               # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Tuotteiden ja palvelujen ajantasainen kuvaus, jota kaikki agentit käyttävät.
+> **Mitä varten.** Agentti tarvitsee yhden paikan, josta se näkee, mitä yritys myy. Jos tuote ei ole täällä, agentti ei saa tarjota sitä eikä keksiä sen ominaisuuksia.
 >
-> **Kirjoita tähän:** Mitä kukin tuote ja palvelu sisältää ja mitä ei, mallit ja versiot sekä viimeaikaiset muutokset, esimerkiksi jos tuote on jaettu kahdeksi malliksi. Pidä hinnat erillään omassa tiedostossaan.
+> **Mistä kootaan.** Tuotekuvaukset, hinnasto, verkkosivut, esitteet, käyttöohjeet ja tuotekehityksen julkaisutiedotteet. Vertaa niitä: verkkosivuilla on usein tuotteita, joita ei enää myydä.
 >
-> **Vastuuhenkilö:** Tuote- tai palvelupäällikkö.
+> **Ketä kuullaan.** Myynti, tuotepäällikkö ja tuotekehitys. Tuki tietää, mistä malleista asiakkaat kysyvät eniten ja mitkä mallit sekoittuvat keskenään.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Tuotekuvaukset kopioidaan markkinointikielellä. Agentti tarvitsee käyttötarkoituksen, mallien erot ja rajat, ei myyntipuhetta. Toinen virhe on unohtaa mallien versiot ja jaot, jolloin agentti neuvoo väärän mallin ohjeella.
+>
+> **Valmis, kun.** Jokaisella mallilla on käyttötarkoitus ja erot muihin malleihin, jokaisella palvelulla on sisältö ja Mitä emme tee -osio on täytetty.
+>
+> *Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa se omallasi.*
 
 # Tuotteet ja palvelut
 
 ## Mittalaitteet
+
+> **Ohje.** Yksi rivi mallia kohden: käyttötarkoitus ja se, mikä erottaa mallin muista. Kirjaa mallien jaot ja vanhat nimet, koska asiakkaat käyttävät niitä yhä.
+
 | Malli | Käyttö | Huomio |
 |---|---|---|
-| Malli 200 | Prosessimittaukset teollisuudessa | Jaettu 2024 malleiksi 200 ja 200-S. Malli 200-S on suunniteltu kosteisiin olosuhteisiin. |
-| Malli 300 | Ympäristömittaukset, kolme suuretta yhtä aikaa | Laiteohjelmisto 4.x vaaditaan pilvipalveluun. |
+| Malli 200 | Prosessimittaukset teollisuudessa | Jaettu 2024 malleiksi 200 ja 200-S. Malli 200-S on tehty kosteisiin olosuhteisiin. |
+| Malli 300 | Ympäristömittaukset, kolme suuretta yhtä aikaa | Pilvipalvelu vaatii laiteohjelmiston 4.x. |
 
-Tarkat tekniset tiedot ovat käyttöohjeissa (08-sources). Rajoitetut tekniset tiedot ks. export-control.md.
+*Jatka tästä: lisävarusteet, varaosat, myynnistä poistuneet mallit, joita asiakkailla on yhä käytössä.*
 
-## Analyysiohjelmisto
-Sisältyy laitteen hintaan. Päivitykset sisältyvät kolmeksi vuodeksi.
+Tarkat tekniset tiedot ovat käyttöohjeissa kansiossa [08-sources](../08-sources/index.md). Rajoitetut tekniset tiedot: [export-control.md](../01-company/export-control.md).
 
-## Pilvipalvelu
-Mittausdatan tallennus, raportit ja hälytykset verkossa. 1.4.2027 alkaen erillinen vuositilaus. Ennen 1.4.2027 ostettuihin laitteisiin se sisältyy kolmen vuoden ajan ostopäivästä.
+## Ohjelmistot ja pilvipalvelu
+
+> **Ohje.** Mitä ohjelmistoja tuotteisiin kuuluu, mitä ne maksavat ja miten niiden ehdot ovat muuttuneet.
+
+**Analyysiohjelmisto.** Sisältyy laitteen hintaan. Päivitykset sisältyvät kolmeksi vuodeksi.
+
+**Pilvipalvelu.** Mittausdatan tallennus, raportit ja hälytykset verkossa. 1.4.2027 alkaen erillinen vuositilaus. Ennen 1.4.2027 ostettuihin laitteisiin se sisältyy kolmen vuoden ajan ostopäivästä.
 
 ## Palvelut
-- **Kalibrointi:** omassa laboratoriossa, sertifikaatin kanssa.
-- **Huolto:** korjaukset ja määräaikaishuolto.
-- **Koulutus:** käyttökoulutus asiakkaalle tai jälleenmyyjälle.
-- **Tuotetuki:** puhelin, sähköposti ja tikettijärjestelmä.
+
+> **Ohje.** Jokainen palvelu ja sen sisältö yhdellä tai kahdella virkkeellä.
+
+- **Kalibrointi.** Omassa laboratoriossa, sertifikaatin kanssa.
+
+*Jatka tästä: huolto, koulutus, tuotetuki, asennus.*
 
 ## Mitä emme tee
-- Emme tee mittauksia asiakkaan puolesta. Ohjaamme mittauspalvelukumppanille, ks. sales/playbook.md.
+
+> **Ohje.** Palvelut ja tuotteet, joita asiakkaat kysyvät mutta joita yritys ei tarjoa. Kerro, minne asiakas ohjataan.
+
+- Emme tee mittauksia asiakkaan puolesta. Ohjaamme mittauspalvelukumppanille, katso [myynnin pelikirja](../03-functions/sales/playbook.md).
+
+*Jatka tästä.*
+
+## Ristiriidat ja avoimet kohdat
+
+- Verkkosivuilla malli 200 näkyy yhä ilman 200-S-varianttia. Päättäjä: markkinointijohtaja.

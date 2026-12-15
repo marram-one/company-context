@@ -1,45 +1,76 @@
 ---
-id: XX-00
-title: "[Otsikko]"
-type: policy
-owner: "[Rooli, ei nimeä]"
-approved_by: "[Rooli]"
-version: 0.1
-status: draft
-effective: 
-review_by: [VVVV-KK-PP]
-applies_to: all
-supersedes: 
-sources: []
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+# Korvaa hakasulkeissa olevat arvot. Poista rivit, joita et tarvitse, paitsi type.
+
+type: Policy                                # pakollinen · Policy, Playbook, Reference, Register, Guide, Example, Source, Decision
+title: "[Nimi, jolla ihmiset tiedoston tuntevat]"
+description: "[Yksi virke agentille: mitä tässä on ja milloin tämä luetaan.]"
+tags: [hakusana]                            # samat sanat kuin sanastossa
+status: draft                               # draft, kunnes vastuuhenkilö hyväksyy · sitten stable
+stale_after: VVVV-KK-PP                     # tarkista viimeistään tänä päivänä
+sources:                                    # mistä sisältö on koottu
+  - resource: "[verkko-osoite tai /-alkuinen polku kansion juuresta]"
+    title: "[Lähteen nimi]"
+generated:                                  # kuka kirjoitti tämän version
+  by: "human:[rooli]"
+  at: VVVV-KK-PP
+# verified lisätään, kun vastuuhenkilö hyväksyy:
+# verified:
+#   - by: "human:[rooli]"
+#     at: VVVV-KK-PP
+
+id: "[etuliite-numero]"                     # oma kenttä · etuliitteet: docs/header-fields.md
+owner: "[Vastuuhenkilö roolina]"            # oma kenttä
+version: "0.1"                              # oma kenttä
+effective: VVVV-KK-PP                       # oma kenttä · voimassa tästä päivästä
+applies_to: all                       # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                   # oma kenttä · public, internal, confidential, restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Tyhjä pohja yrityksen tason ohjeelle (01-company).
+> **Mitä varten.** [Kirjoita yhdellä tai kahdella virkkeellä, miksi agentti tarvitsee tämän säännön ja mitä tapahtuu ilman sitä.]
 >
-> **Kirjoita tähän:** Kopioi pohja, anna sille tunniste ja täytä otsake (ks. docs/header-fields.md). Kirjoita säännöt niin, ettei kone voi tulkita niitä kahdella tavalla, ja kirjaa rajat ja tilanteet, joissa kysytään ihmiseltä, koska ne puuttuvat ihmisille kirjoitetuista ohjeista lähes aina.
+> **Mistä kootaan.** [Mistä ihmisille tehdyistä ohjeista, sopimuksista ja järjestelmistä sääntö kootaan.]
 >
-> **Vastuuhenkilö:** Se, joka vastaa asiasta jo ihmisille.
+> **Ketä kuullaan.** [Ketä pitää haastatella. Ota mukaan ne, jotka tekevät työtä päivittäin, eivät vain ohjeen kirjoittaja.]
+>
+> **Mikä menee yleensä pieleen.** [Tyypillinen virhe tämän tiedoston kokoamisessa.]
 
-# [Otsikko]
+# [Nimi]
 
-## Lyhyesti
-[Yksi tai kaksi lausetta: mikä on pääsääntö.]
+## Periaate
+
+> **Ohje.** Yksi tai kaksi virkettä. Agentti palaa tähän, kun mikään sääntö ei sovi tilanteeseen.
 
 ## Säännöt
-- [Sääntö, joka on niin selvä, että kone ei voi tulkita sitä kahdella tavalla]
+
+> **Ohje.** Säännöt käskymuodossa, yksi riville. Kirjoita niin tarkasti, että noudattamisen voi tarkistaa. Viittaa toisiin tiedostoihin linkillä äläkä toista niitä.
+
+*Jatka tästä.*
 
 ## Esimerkit
-| Huono | Hyvä |
-|---|---|
-| [ ] | [ ] |
+
+> **Ohje.** Tilanteita, joissa sääntöä sovelletaan. Agentti oppii esimerkeistä enemmän kuin säännöistä.
+
+*Jatka tästä.*
 
 ## Rajat
-- [Mitä ei saa tehdä. Ihmisille kirjoitetuista ohjeista tämä puuttuu lähes aina.]
 
-## Kysy ihmiseltä, kun
-- [Tilanne ja kenelle. Tämäkin puuttuu lähes aina.]
+> **Ohje.** Mitä agentti ei tee koskaan.
+
+*Jatka tästä.*
+
+## Siirrä ihmiselle, kun
+
+> **Ohje.** Tilanteet, joissa agentti lopettaa. Yleiset siirtosäännöt ovat tiedostossa 01-company/escalation.md.
+
+*Jatka tästä.*
 
 ## Poikkeukset
-- [Poikkeus, kuka hyväksyi ja milloin]
+
+> **Ohje.** Toimintojen poikkeukset. Kirjaa, kuka hyväksyi ja milloin.
+
+## Ristiriidat ja avoimet kohdat
+
+> **Ohje.** Mitä ei ole päätetty. Jokaiselle päättäjä. Kun asia on päätetty, siirrä se oikeaan osioon.

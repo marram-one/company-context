@@ -1,52 +1,79 @@
 ---
-id: ROOT-03
-title: "Agenttirekisteri"
-type: reference
-owner: "Kansion ylläpitäjä"
-approved_by: "Toimitusjohtaja"
-version: 1.2
-status: approved
-effective: 2027-02-01
-review_by: 2027-05-01
-applies_to: all
-supersedes: ROOT-03 v1.1
-sources: []
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Register                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Agenttirekisteri"                     # nimi, jolla ihmiset tiedoston tuntevat
+description: "Kaikki yrityksen agentit: tehtävä, rajapinta, vastuuhenkilö, työohjeen sijainti, mitä kukin lukee kansiosta ja kenellä on kopio. Lue, kun tiedosto muuttuu ja pitää tietää, kenen käytös muuttuu."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [agentit, rekisteri, kopiot]            # hakusanat, samat sanat kuin sanastossa
+status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-04-15                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:kansion-yllapitaja"
+  at: 2027-03-15
+verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
+  - by: "human:kansion-yllapitaja"
+    at: 2027-03-15
+
+id: ROOT-03                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: all                               # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Lista yrityksen kaikista agenteista. Siitä näkee, mitkä agentit lukevat mitäkin tiedostoa, kun jokin muuttuu.
+> **Mitä varten.** Kun tiedosto muuttuu, rekisteristä näkee, minkä agenttien käytös muuttuu ja kenen kopio pitää päivittää. Ilman rekisteriä kukaan ei tiedä, kuinka monta agenttia yrityksessä on.
 >
-> **Kirjoita tähän:** Jokaisesta agentista nimi, tehtävä, kenen kanssa se toimii (suora, välillinen tai sisäinen), mistä se lukee yrityksen tiedot, vastuuhenkilö, rakentaja ja työohjeen sijainti. Kysy jokaiselta tiimiltä erikseen. Ohjelmistojen sisäiset tekoälyt ja omat kokeilut jäävät listasta helpoimmin pois. Kirjaa myös tulossa olevat agentit.
+> **Mistä kootaan.** Ohjelmistojen hallintapaneelit (mitkä tekoälyominaisuudet on kytketty päälle), toimittajasopimukset, osastojen hankinnat ja työntekijöiden itse rakentamat agentit. Kysy jokaiselta toiminnolta erikseen.
 >
-> **Vastuuhenkilö:** Kansion ylläpitäjä. Jokaisen rivin tarkistaa agentin vastuuhenkilö.
+> **Ketä kuullaan.** Jokainen toiminnon vetäjä, IT ja hankinta. Kysy myös työntekijöiltä, koska itse rakennetut agentit eivät näy missään järjestelmässä.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Rekisteriin kirjataan vain viralliset hankinnat. Ohjelmistojen sisäiset agentit ja itse rakennetut puuttuvat, vaikka juuri ne lukevat vanhoja kopioita.
+>
+> **Valmis, kun.** Jokaisella agentilla on vastuuhenkilö ja tieto siitä, lukeeko se kansiota vai kopiota, ja jokainen kopio on kopiotaulukossa.
+>
+> *Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa se omallasi.*
 
 # Agenttirekisteri
 
-Kaikki tekoälyt, jotka tekevät Esimerkkiyrityksessä työtä: ohjelmistojen sisäiset, toimittajien rakentamat, osastojen hankkimat ja itse rakennetut. Kun tiedosto muuttuu, tästä näkee, kenen käytös muuttuu.
+Kaikki tekoälyt, jotka tekevät yrityksessä työtä: ohjelmistojen sisäiset, toimittajien rakentamat, osastojen hankkimat ja itse rakennetut.
 
-**Rajapinta:** suora (toimii itse asiakkaan, jälleenmyyjän tai alihankkijan kanssa), välillinen (tuotos kulkee ihmisen kautta hänen nimissään), sisäinen (palvelee omia työntekijöitä).
+**Rajapinta:** suora (toimii itse asiakkaan, jälleenmyyjän tai alihankkijan kanssa), välillinen (tuotos kulkee ihmisen kautta hänen nimissään) tai sisäinen (palvelee omia työntekijöitä).
 
-| Agentti | Tehtävä | Rajapinta | Vastuuhenkilö | Rakentaja | Työohje on | Lukee kansiosta | Kansiosta vai kopio |
-|---|---|---|---|---|---|---|---|
-| Tarjousagentti | Tekee tarjousluonnokset | Välillinen, myyjän kautta | Jukka Virta, myyntijohtaja | Ohjelmistotalo Kvantti Oy | Skilli `tarjousagentti` Kvantin ympäristössä | promises, tone-of-voice, products-and-services, prices-and-terms, sales/playbook | Kansiosta |
-| Tuotetuen chat | Vastaa asiakkaiden kysymyksiin | Suora, asiakkaat | Minna Laakso, tuotetukipäällikkö | Tikettijärjestelmän toimittaja | Toimittajan portaali, asetuskenttä | glossary, tone-of-voice, promises, products-and-services, escalation, data-handling | Kopio. Päivitetään samana päivänä kuin lähde. |
-| Jälleenmyyjäportaalin avustaja | Vastaa jälleenmyyjien teknisiin kysymyksiin | Suora, jälleenmyyjät | Elina Rantanen, vientipäällikkö | Portaalin toimittaja | Toimittajan järjestelmä | glossary, products-and-services, export-control, distributors/playbook, 08-sources | Kansiosta rajapinnan kautta |
-| Käyntien uudelleenjärjestely | Siirtää kalibrointi- ja huoltokäyntejä poissaolojen takia | Suora, asiakkaat | Huoltopäällikkö | HR-järjestelmän toimittaja | Toimittajan järjestelmä | data-handling, tone-of-voice, field-service/playbook | Kopio |
-| Vianetsintäagentti | Ehdottaa vian syitä laitteiden lokeista | Sisäinen | Pekka Hautala, tukiinsinööri | Pekka itse | Projektin ohje Pekan tekoälyavustajassa | glossary, customer-support/playbook, 08-sources | Kansiosta |
-| Hankinnan agentti | Pyytää tarjouksia alihankkijoilta | Suora, alihankkijat | Riikka Salo, hankintapäällikkö | Hankintajärjestelmän toimittaja | Toimittajan järjestelmä | authority-limits, quality-requirements, procurement/playbook (luonnos) | Ei vielä kytketty |
-| Lomakysymykset | Vastaa työntekijöiden kysymyksiin | Sisäinen | HR-assistentti | HR itse | Projektin ohje | data-handling | Kansiosta |
+## Agentit
+
+> **Ohje.** Yksi rivi agenttia kohden. Kirjaa vastuuhenkilö roolina. Merkitse puutteet näkyviin: agentti ilman vastuuhenkilöä tai agentti, joka lukee kopiota, jota kukaan ei päivitä.
+
+| Agentti | Tehtävä | Rajapinta | Vastuuhenkilö | Työohje on | Lukee kansiosta | Kansiosta vai kopio |
+|---|---|---|---|---|---|---|
+| Tarjousagentti | Tekee tarjousluonnokset | Välillinen, myyjän kautta | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, tone-of-voice, products-and-services, prices-and-terms, sales/ | Kansiosta |
+| Tuotetuen chat | Vastaa asiakkaiden kysymyksiin | Suora, asiakkaat | Tuotetukipäällikkö | Tikettijärjestelmän asetuskenttä | glossary, tone-of-voice, promises, products-and-services, escalation, data-handling, customer-support/ | Kopio, päivitetään samana päivänä kuin lähde |
+| Vianetsintäagentti | Ehdottaa vian syitä laitteiden lokeista | Sisäinen | Tukiinsinööri, joka rakensi sen | Projektin ohje tekoälyavustajassa | glossary, customer-support/, 08-sources | Kansiosta |
+| Hankinnan agentti | Pyytää tarjouksia alihankkijoilta | Suora, alihankkijat | Hankintapäällikkö | Hankintajärjestelmä | authority-limits, quality-requirements, procurement/ | Ei vielä kytketty, pelikirja on luonnos |
+| Raporttiavustaja | Tiivistää huoltoraportit | Välillinen, teknikon kautta | PUUTTUU | Huoltojärjestelmän oma tekoälyominaisuus | Ei mitään | Ei kytketty. Löytyi kartoituksessa. |
+
+*Jatka tästä: jälleenmyyjäportaalin avustaja, käyntien uudelleenjärjestely, HR:n kysymysbotti, markkinoinnin tekstiagentti.*
 
 ## Kopiot
 
-| Agentti | Kopioitu tiedosto | Kopion versio | Päivitetty |
-|---|---|---|---|
-| Tuotetuen chat | tone-of-voice.md | 2.1 | 2027-01-12 |
-| Tuotetuen chat | products-and-services.md | 3.0 | 2027-03-15 |
-| Tuotetuen chat | promises.md | 2.0 | 2027-03-15 |
-| Käyntien uudelleenjärjestely | data-handling.md | 1.1 | 2027-02-20 |
+> **Ohje.** Agentit, jotka eivät lue kansiota suoraan vaan kopiota, esimerkiksi toimittajan asetuskenttään liitettyä tekstiä. Jokainen kopio vanhenee, kun lähde muuttuu.
 
-Kopion versio tarkistetaan kuukausikatsauksessa. Jos se on eri kuin lähteen versio, kopio päivitetään samana päivänä.
+| Agentti | Kopioitu tiedosto | Kopion versio | Lähteen versio | Päivitetty |
+|---|---|---|---|---|
+| Tuotetuen chat | tone-of-voice.md | 2.1 | 2.1 | 2027-01-12 |
+| Tuotetuen chat | promises.md | 1.4 | 2.0 | 2026-11-02 |
+
+Tuotetuen chatin lupauskopio on vanhentunut: siinä pilvipalvelu sisältyy yhä laitteen hintaan. Kopio päivitetään heti.
+
+*Jatka tästä.*
+
+## Miten muutos tehdään
+
+1. Vastuuhenkilö muuttaa tiedostoa. Gitissä muutos tehdään ehdotuksena (pull request), SharePointissa ja Googlessa suoraan tiedostoon.
+2. Vastuuhenkilö nostaa otsakkeen versiota, päivittää `generated`-kentän ja hyväksyy muutoksen `verified`-kenttään.
+3. Kansion ylläpitäjä kirjaa muutoksen [log.md](log.md)-tiedostoon ja päivittää [kartan](00-MAP.md), jos tiedosto on uusi, poistettu tai sen tila muuttui.
+4. Ylläpitäjä katsoo tästä rekisteristä, mitkä agentit lukevat tiedostoa, ja päivittää kopiot samana päivänä.
+5. Jokaiselta näistä agenteista kysytään kysymys, jota muutos koskee. Jos vastaus on vanha, kytkentä ei toimi.

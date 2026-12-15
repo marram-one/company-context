@@ -1,44 +1,70 @@
 ---
-id: OF-02
-title: "Hinnat ja ehdot"
-type: reference
-owner: "Myyntijohtaja"
-approved_by: "Talousjohtaja"
-version: 2.3
-status: approved
-effective: 2026-10-01
-review_by: 2027-03-31
-applies_to: all
-supersedes: OF-02 v2.2
-sources: [hinnasto-2026-10.xlsx]
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Reference                               # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Hinnat ja ehdot"                      # nimi, jolla ihmiset tiedoston tuntevat
+description: "Voimassa oleva hinnasto ja myyntiehdot 31.3.2027 asti. Lue, kun kerrot hinnan tai ehdon. Älä käytä luonnoshinnastoa."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [hinnasto, ehdot, takuu]                # hakusanat, samat sanat kuin sanastossa
+status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-03-31                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+sources:                                      # mistä sisältö on koottu · /-alkuinen polku luetaan kansion juuresta
+  - resource: https://example.sharepoint.com/sites/myynti/hinnasto-2026-10.xlsx
+    title: Hinnasto lokakuu 2026
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:myyntijohtaja"
+  at: 2026-09-25
+verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
+  - by: "human:myyntijohtaja"
+    at: 2026-10-01
+
+id: OF-02                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "2.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2026-10-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: all                               # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Voimassa olevat hinnat, toimitusajat ja ehdot.
+> **Mitä varten.** Agentti kertoo hintoja vain tästä tiedostosta. Kun hinnasto on kopioitu agentin asetuksiin, se jää vanhaksi heti seuraavassa hinnanmuutoksessa.
 >
-> **Kirjoita tähän:** Hinnat tai viittaus hinnastoon sekä voimassaolo. Kun hinnasto muuttuu, uusi versio tehdään ensin luonnokseksi, kuten prices-and-terms-v3-draft.md, ja tila vaihdetaan, kun se on hyväksytty.
+> **Mistä kootaan.** Voimassa oleva hinnasto, myynti- ja toimitusehdot sekä takuuehdot.
 >
-> **Vastuuhenkilö:** Myynti tai talous.
+> **Ketä kuullaan.** Myyntijohtaja ja talous.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Hinnasto kopioidaan ilman voimassaoloaikaa. Kirjoita aina, mihin asti hinnat ovat voimassa, ja aseta stale_after samaan päivään.
+>
+> **Valmis, kun.** Jokaisella hinnalla on yksikkö ja arvonlisäveron käsittely, ja voimassaolo on kirjattu sekä tekstiin että otsakkeeseen.
+>
+> *Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa se omallasi.*
 
 # Hinnat ja ehdot
 
-Voimassa 31.3.2027 asti. Uusi hinnasto on luonnoksena tiedostossa prices-and-terms-v3-draft.md, eikä sitä saa vielä käyttää.
+Voimassa 31.3.2027 asti. Uusi hinnasto on luonnoksena tiedostossa [prices-and-terms-v3-draft.md](prices-and-terms-v3-draft.md), eikä sitä saa vielä käyttää.
+
+## Hinnat
+
+> **Ohje.** Hinnat ovat pohjassa paikkamerkkejä. Kirjoita omat hintasi ja yksiköt.
 
 | Tuote tai palvelu | Hinta (alv 0 %) |
 |---|---|
 | Malli 200 tai 200-S | [hinta] |
-| Malli 300 | [hinta] |
 | Pilvipalvelu | Sisältyy laitteen hintaan kolmeksi vuodeksi |
-| Kalibrointi | [hinta] / laite |
+
+*Jatka tästä: malli 300, kalibrointi, huolto, koulutus, rahti.*
 
 ## Ehdot
-- Toimitusaika vahvistetaan aina tuotannolta, ks. sales/playbook.md.
+
+> **Ohje.** Ehdot, joita asiakkaat kysyvät. Pitkät sopimusehdot jäävät lähteeseen. Tähän tulee se, mitä agentti saa kertoa.
+
+- Toimitusaika vahvistetaan aina tuotannolta. Katso [myynnin pelikirja](../03-functions/sales/playbook.md).
 - Takuu 24 kuukautta.
-- Jälleenmyyjähinnat ovat jälleenmyyjäsopimuksissa, eivät tässä tiedostossa.
+
+*Jatka tästä: maksuehdot, toimitusehto, palautusoikeus.*
 
 ## Rajat
-- Älä anna hinta-arviota korjauksesta, ks. promises.md.
+
+- Älä anna hinta-arviota korjauksesta. Katso [promises.md](../01-company/promises.md).
+- Jälleenmyyjien hinnat ovat jälleenmyyjäsopimuksissa eivätkä tässä tiedostossa.

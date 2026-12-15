@@ -1,41 +1,53 @@
 ---
-id: FN-PR-01
-title: "Hankinnan pelikirja: tarjouspyyntö"
-type: playbook
-owner: "Hankintapäällikkö"
-approved_by: ""
-version: 0.3
-status: draft
-effective: 
-review_by: 2027-04-01
-applies_to: procurement
-supersedes: 
-sources: []
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Playbook                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Hankinnan pelikirja: tarjouspyyntö"   # nimi, jolla ihmiset tiedoston tuntevat
+description: "LUONNOS. Miten tarjouspyyntö alihankkijalle tehdään. Älä käytä ennen kuin tila on stable."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [hankinta, alihankinta, luonnos]        # hakusanat, samat sanat kuin sanastossa
+status: draft                                 # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:hankintapaallikko"
+  at: 2027-03-01
+
+id: FN-PR-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Hankintapäällikkö                      # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "0.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+applies_to: [procurement]                     # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Esimerkki keskeneräisestä pelikirjasta. Kartassa se on merkitty tilaan "luonnos, älä käytä", joten agentit eivät lue sitä ennen hyväksyntää.
+> **Mitä varten.** Hankinnan agentti lähettää tarjouspyyntöjä alihankkijoille. Pelikirja kertoo, mitä pyynnössä on aina ja mitä agentti ei saa sopia.
 >
-> **Kirjoita tähän:** Miten hankinta pyytää tarjouksia alihankkijoilta, mitkä laatuvaatimukset liitetään mukaan ja mistä ne luetaan.
+> **Mistä kootaan.** Hankintaohje, hyväksyttyjen alihankkijoiden lista, laatuvaatimukset ja vanhat tarjouspyynnöt.
 >
-> **Vastuuhenkilö:** Hankintapäällikkö.
+> **Ketä kuullaan.** Hankintapäällikkö ja laatupäällikkö.
 >
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Mikä menee yleensä pieleen.** Pelikirja jää luonnokseksi, mutta agentti kytketään silti. Agenttia ei kytketä ennen kuin pelikirjan tila on stable.
+>
+> **Valmis, kun.** Kaikki hakasulkeissa olevat kohdat on täytetty ja hankintapäällikkö on hyväksynyt tiedoston.
+>
+> *Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa se omallasi.*
 
 # Hankinnan pelikirja: tarjouspyyntö · LUONNOS
 
-## Lyhyesti
+## Periaate
+
 [Kirjoita: mitä tarjouspyynnössä on aina ja kenelle se lähetetään.]
 
 ## Kulku
+
 1. [Hyväksytyt alihankkijat ja mistä lista löytyy]
 2. [Mitä tietoja pyyntöön tulee, mukaan lukien laatuvaatimusdokumentin voimassa oleva versio]
 3. [Kuka hyväksyy ennen lähetystä]
 
 ## Rajat
+
 - [Mitä agentti ei saa sopia alihankkijan kanssa]
 
-## Kysy ihmiseltä, kun
+## Siirrä ihmiselle, kun
+
 - [ ]

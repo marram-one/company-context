@@ -1,32 +1,39 @@
 ---
-id: OF-02
-title: "Hinnat ja ehdot"
-type: reference
-owner: "Myyntijohtaja"
-approved_by: ""
-version: 3.0
-status: draft
-effective: 2027-04-01
-review_by: 2027-09-30
-applies_to: all
-supersedes: OF-02 v2.3
-sources: [hinnasto-2027-04-luonnos.xlsx]
-confidentiality: internal
+# Otsake: Open Knowledge Format v0.3. Kenttien selitykset: docs/header-fields.md
+
+type: Reference                               # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
+title: "Hinnat ja ehdot, luonnos"             # nimi, jolla ihmiset tiedoston tuntevat
+description: "LUONNOS. Hinnasto, joka tulee voimaan 1.4.2027, kun se on hyväksytty. Älä käytä tätä tiedostoa, vaan tiedostoa prices-and-terms.md."
+# ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
+tags: [hinnasto, luonnos]                     # hakusanat, samat sanat kuin sanastossa
+status: draft                                 # draft = ei käytössä · stable = käytössä · deprecated = korvattu
+stale_after: 2027-09-30                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
+sources:                                      # mistä sisältö on koottu · /-alkuinen polku luetaan kansion juuresta
+  - resource: https://example.sharepoint.com/sites/myynti/hinnasto-2027-04-luonnos.xlsx
+    title: Hinnastoluonnos huhtikuu 2027
+generated:                                    # kuka kirjoitti tämän version ja milloin
+  by: "human:myyntijohtaja"
+  at: 2027-03-15
+
+id: OF-02                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
+version: "3.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+effective: 2027-04-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+applies_to: all                               # oma kenttä · all tai lista toiminnoista
+confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
-> **Täyttöohje** · poista tämä laatikko, kun tiedosto on valmis.
+> **Ohje · poista tämä laatikko, kun tiedosto on valmis**
 >
-> **Mitä varten:** Esimerkki siitä, miten tuleva versio valmistellaan: sama tunniste, uusi versio, tila draft ja kartassa merkintä "luonnos, älä käytä".
+> **Mitä varten.** Tämä tiedosto näyttää, miten luonnos elää kansiossa voimassa olevan version rinnalla. Otsakkeessa `status: draft` kertoo agentille, ettei tiedostoa käytetä. Tiedostolla ei ole vielä `verified`-kenttää, koska kukaan ei ole hyväksynyt sitä.
 >
-> **Kirjoita tähän:** Kun luonnos hyväksytään, se korvaa nykyisen tiedoston. Vanha versio siirretään kansioon 09-archive/, ja muutos kirjataan muutoslokiin.
+> **Tunniste.** Luonnos käyttää samaa tunnistetta (OF-02) kuin voimassa oleva hinnasto, koska kyse on saman dokumentin seuraavasta versiosta.
 >
-> **Vastuuhenkilö:** Sama kuin nykyisellä hinnastolla.
->
-> **Esimerkki:** Esimerkkisisältö on kuvitteellisen suomalaisen mittalaitevalmistajan. Korvaa nimet, hinnat ja ehdot omillasi.
+> **Kun luonnos hyväksytään.** Katso kansion [README](README.md), kohta Luonnos ja voimassa oleva versio.
 
 # Hinnat ja ehdot · LUONNOS
 
-Tämä on luonnos. Älä käytä ennen kuin tila on approved ja kartassa lukee hyväksytty.
+Tämä on luonnos. Älä käytä ennen kuin otsakkeen tila on `stable` ja kartassa lukee hyväksytty.
 
 | Tuote tai palvelu | Hinta (alv 0 %) |
 |---|---|
