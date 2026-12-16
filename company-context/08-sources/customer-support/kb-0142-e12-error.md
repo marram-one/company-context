@@ -3,7 +3,7 @@
 
 type: Source                                  # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "KB-0142: virhekoodi E12"              # nimi, jolla ihmiset tiedoston tuntevat
-description: "Vanha tietopankkiartikkeli virhekoodista E12 ja sen tarkistusmuistio. Artikkelin raja-arvo on vanhentunut laiteohjelmistosta 4.2 alkaen. Käytä harkintakorttia, älä tätä artikkelia."
+description: "Vanha tietopankkiartikkeli virhekoodista E12 ja sen tarkistusmuistio; artikkelin raja-arvo on vanhentunut laiteohjelmistosta 4.2 alkaen; käytä harkintakorttia, älä tätä artikkelia."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [E12, vianetsintä, tietopankki]         # hakusanat, samat sanat kuin sanastossa
 status: deprecated                            # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,16 +13,15 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Tietopankkiartikkeli KB-0142, 2023
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:tukiinsinoori"
-  at: 2027-02-28
+  at: "2027-02-28T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:tuotetukipaallikko"
-    at: 2027-03-01
-
-id: SRC-CS-0142                               # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Tuotetukipäällikkö                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-applies_to: [customer-support]                # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-03-01T12:00:00+02:00"
+x-company-id: SRC-CS-0142                               # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Tuotetukipäällikkö                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-applies_to: [customer-support]                # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko omasta lähteestäsi**

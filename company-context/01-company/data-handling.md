@@ -3,7 +3,7 @@
 
 type: Policy                                  # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Tietojen käsittely"                   # nimi, jolla ihmiset tiedoston tuntevat
-description: "Mitä asiakkaiden, työntekijöiden ja kumppaneiden tietoja agentti saa käyttää, yhdistää ja kertoa. Lue ennen kuin haet, yhdistät tai kerrot tietoa henkilöstä tai asiakkaasta."
+description: "Mitä asiakkaiden, työntekijöiden ja kumppaneiden tietoja agentti saa käyttää, yhdistää ja kertoa; lue ennen kuin haet, yhdistät tai kerrot tietoa henkilöstä tai asiakkaasta."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [tietosuoja, henkilötiedot, mittausdata]  # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -15,17 +15,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Käyttöoikeusohje 2026
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:tietosuojavastaava"
-  at: 2027-02-15
+  at: "2027-02-15T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:toimitusjohtaja"
-    at: 2027-02-20
-
-id: CO-07                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Tietosuojasta vastaava                 # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.1"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-02-20                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-02-20T12:00:00+02:00"
+x-company-id: CO-07                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Tietosuojasta vastaava                 # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.1"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-02-20                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

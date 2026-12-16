@@ -46,41 +46,42 @@ sources:
 
 generated:
   by: human:markkinointijohtaja
-  at: 2027-01-10
+  at: "2027-01-10T12:00:00+02:00"
 # Kuka kirjoitti tämän version ja milloin. Ihminen merkitään human:-alkuisena,
 # agentti tuotteen nimellä ja versiolla (esimerkiksi tukiagentti/2.3).
 
 verified:
   - by: human:toimitusjohtaja
-    at: 2027-01-12
+    at: "2027-01-12T12:00:00+02:00"
 # Kuka hyväksyi version ja milloin. OKF v0.3:ssa hyväksyntä on voimassa vain,
 # jos sen päivä on sama tai myöhempi kuin generated.at. Kun joku muuttaa
 # tiedostoa, se pitää hyväksyä uudelleen. Vanhat hyväksynnät jäävät listaan
 # historiaksi.
 
 # ── Yrityksen omat kentät ────────────────────────────────────────────
-# OKF sallii omat kentät. Nämä ovat niitä, joita laatujärjestelmä ja
+# OKF sallii omat kentät, ja ne alkavat etuliitteellä x-company-, jotta ne
+# eivät koskaan törmää OKF:n tuleviin kenttiin. Nämä ovat niitä, joita laatujärjestelmä ja
 # vastuunjako tarvitsevat.
 
-id: CO-02
+x-company-id: CO-02
 # Lyhyt tunniste, jolla ihmiset viittaavat tiedostoon. OKF:ssä tiedoston
 # varsinainen tunniste on sen polku. Etuliitteet: /docs/header-fields.md
 
-owner: Markkinointijohtaja
+x-company-owner: Markkinointijohtaja
 # Vastuuhenkilö. Rooli eikä nimi, koska ihmiset vaihtuvat. Vastuuhenkilö
 # vastaa samasta asiasta jo ihmisille.
 
-version: "2.1"
+x-company-version: "2.1"
 # Iso numero muuttuu, kun sääntö muuttuu. Pieni numero, kun sanamuoto tai
 # esimerkki muuttuu.
 
-effective: 2027-01-12
+x-company-effective: 2027-01-12
 # Päivä, josta lähtien tämä versio on voimassa. Voi olla tulevaisuudessa.
 
-applies_to: all
+x-company-applies_to: all
 # all tai lista toiminnoista, esimerkiksi [sales, customer-support].
 
-confidentiality: internal
+x-company-confidentiality: internal
 # public, internal tai confidential. Määrää, saako agentti kertoa
 # tiedoston sisältöä asiakkaalle.
 ---

@@ -19,12 +19,12 @@ generated:                                  # kuka kirjoitti tämän version
 #   - by: "human:[rooli]"
 #     at: VVVV-KK-PP
 
-id: "[etuliite-numero]"                     # oma kenttä · etuliitteet: docs/header-fields.md
-owner: "[Vastuuhenkilö roolina]"            # oma kenttä
-version: "0.1"                              # oma kenttä
-effective: VVVV-KK-PP                       # oma kenttä · voimassa tästä päivästä
-applies_to: [toiminto]                       # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                   # oma kenttä · public, internal, confidential, restricted
+x-company-id: "[etuliite-numero]"                     # oma kenttä · etuliitteet: docs/header-fields.md
+x-company-owner: "[Vastuuhenkilö roolina]"            # oma kenttä
+x-company-version: "0.1"                              # oma kenttä
+x-company-effective: VVVV-KK-PP                       # oma kenttä · voimassa tästä päivästä
+x-company-applies_to: [toiminto]                       # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                   # oma kenttä · public, internal, confidential, restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

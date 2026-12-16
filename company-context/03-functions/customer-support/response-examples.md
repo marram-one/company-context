@@ -3,24 +3,23 @@
 
 type: Example                                 # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Vastausesimerkit"                     # nimi, jolla ihmiset tiedoston tuntevat
-description: "Esimerkkivastauksia tuotetuen tavallisimpiin tilannetyyppeihin ja perustelu sille, miksi vastaus on hyvä. Lue, kun kirjoitat asiakkaalle ja tilanne on jokin näistä tyypeistä."
+description: "Esimerkkivastauksia tuotetuen tavallisimpiin tilannetyyppeihin ja perustelu sille, miksi vastaus on hyvä; lue, kun kirjoitat asiakkaalle ja tilanne on jokin näistä tyypeistä."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [vastaukset, esimerkit, tuotetuki]      # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
 stale_after: 2027-07-12                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:tuotetukipaallikko"
-  at: 2027-03-01
+  at: "2027-03-01T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:markkinointijohtaja"
-    at: 2027-03-05
-
-id: FN-CS-03                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Tuotetukipäällikkö                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-03-05                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: [customer-support]                # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-03-05T12:00:00+02:00"
+x-company-id: FN-CS-03                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Tuotetukipäällikkö                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-03-05                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: [customer-support]                # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

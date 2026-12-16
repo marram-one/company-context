@@ -3,24 +3,23 @@
 
 type: Guide                                   # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Aloita tästä"                         # nimi, jolla ihmiset tiedoston tuntevat
-description: "Agentin ohje kansion lukemiseen: lukujärjestys, mikä on voimassa ristiriidassa, miten tiedoston tila luetaan ja rajat, jotka koskevat jokaista tehtävää. Lue ennen jokaista tehtävää."
+description: "Agentin ohje kansion lukemiseen: lukujärjestys, mikä on voimassa ristiriidassa, miten tiedoston tila luetaan ja rajat, jotka koskevat jokaista tehtävää; lue ennen jokaista tehtävää."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [aloitus, lukujärjestys]                # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
 stale_after: 2027-06-15                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:kansion-yllapitaja"
-  at: 2027-03-10
+  at: "2027-03-10T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:toimitusjohtaja"
-    at: 2027-03-15
-
-id: ROOT-01                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-03-15T12:00:00+02:00"
+x-company-id: ROOT-01                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**
@@ -62,7 +61,7 @@ Jokaisen tiedoston alussa on otsake. Katso siitä kenttä `status`.
 | draft | Älä käytä, vaikka tiedosto on kansiossa. |
 | deprecated | Älä käytä. Käytä tiedostoa, joka on kentässä `superseded_by`. |
 
-Jos `stale_after`-päivä on ohi, voit käyttää tiedostoa, mutta kerro vastauksessasi, että tieto voi olla vanhentunut. Jos `verified`-kentän viimeisin päivä on aiempi kuin `generated`-kentän päivä, tiedostoa on muutettu hyväksynnän jälkeen. Kerro siitä vastauksessasi. Jos `confidentiality` on `restricted`, käytä tiedostoa vain, jos työohjeesi sen sallii.
+Jos `stale_after`-päivä on ohi, voit käyttää tiedostoa, mutta kerro vastauksessasi, että tieto voi olla vanhentunut. Jos `verified`-kentän viimeisin päivä on aiempi kuin `generated`-kentän päivä, tiedostoa on muutettu hyväksynnän jälkeen. Kerro siitä vastauksessasi. Jos `x-company-confidentiality` on `restricted`, käytä tiedostoa vain, jos työohjeesi sen sallii.
 
 ## Rajat, jotka koskevat jokaista tehtävää
 

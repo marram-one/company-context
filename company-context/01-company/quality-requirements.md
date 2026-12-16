@@ -3,7 +3,7 @@
 
 type: Policy                                  # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Laatuvaatimukset"                     # nimi, jolla ihmiset tiedoston tuntevat
-description: "Mitä pitää aina kirjata reklamaatioista, kalibroinneista, poikkeamista ja alihankinnasta, teki kirjauksen ihminen tai agentti. Lue ennen kuin kirjaat mitään laatujärjestelmään tai tikettiin."
+description: "Mitä pitää aina kirjata reklamaatioista, kalibroinneista, poikkeamista ja alihankinnasta, teki kirjauksen ihminen tai agentti; lue ennen kuin kirjaat mitään laatujärjestelmään tai tikettiin."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [laatu, ISO 9001, kirjaus, reklamaatio, kalibrointi]  # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,17 +13,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Laatukäsikirja v6
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:laatupaallikko"
-  at: 2026-12-10
+  at: "2026-12-10T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:toimitusjohtaja"
-    at: 2026-12-20
-
-id: CO-08                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Laatupäällikkö                         # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.1"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2026-12-20T12:00:00+02:00"
+x-company-id: CO-08                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Laatupäällikkö                         # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.1"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

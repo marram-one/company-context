@@ -3,7 +3,7 @@
 
 type: Policy                                  # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Arvot ja mitä emme tee"               # nimi, jolla ihmiset tiedoston tuntevat
-description: "Mitä yritys ei tee, vaikka asiakas pyytäisi tai se olisi kannattavaa. Lue, kun pyyntö tuntuu oudolta tai kun säännöt eivät kerro, mitä tehdä."
+description: "Mitä yritys ei tee, vaikka asiakas pyytäisi tai se olisi kannattavaa; lue, kun pyyntö tuntuu oudolta tai kun säännöt eivät kerro, mitä tehdä."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [arvot, rajat]                          # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,17 +13,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Toimintaperiaatteet 2024
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:toimitusjohtaja"
-  at: 2026-12-01
+  at: "2026-12-01T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:toimitusjohtaja"
-    at: 2026-12-20
-
-id: CO-03                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Toimitusjohtaja                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2026-12-20T12:00:00+02:00"
+x-company-id: CO-03                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Toimitusjohtaja                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

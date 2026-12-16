@@ -3,19 +3,18 @@
 
 type: Playbook                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Hankinnan pelikirja: tarjouspyyntö"   # nimi, jolla ihmiset tiedoston tuntevat
-description: "LUONNOS. Miten tarjouspyyntö alihankkijalle tehdään. Älä käytä ennen kuin tila on stable."
+description: "Luonnos: miten tarjouspyyntö alihankkijalle tehdään; älä käytä ennen kuin tila on stable."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [hankinta, alihankinta, luonnos]        # hakusanat, samat sanat kuin sanastossa
 status: draft                                 # draft = ei käytössä · stable = käytössä · deprecated = korvattu
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:hankintapaallikko"
-  at: 2027-03-01
-
-id: FN-PR-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Hankintapäällikkö                      # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "0.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-applies_to: [procurement]                     # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+  at: "2027-03-01T12:00:00+02:00"
+x-company-id: FN-PR-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Hankintapäällikkö                      # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "0.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-applies_to: [procurement]                     # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

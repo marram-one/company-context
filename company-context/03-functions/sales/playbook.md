@@ -3,7 +3,7 @@
 
 type: Playbook                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Myynnin pelikirja: tarjous"           # nimi, jolla ihmiset tiedoston tuntevat
-description: "Miten tarjousluonnos tehdään tarjouspyynnöstä. Lue, kun teet tarjousta tai vastaat tarjouspyyntöön."
+description: "Miten tarjousluonnos tehdään tarjouspyynnöstä; lue, kun teet tarjousta tai vastaat tarjouspyyntöön."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [myynti, tarjous]                       # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,17 +13,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Tarjouspohja 2026
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:myyntijohtaja"
-  at: 2027-03-12
+  at: "2027-03-12T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:myyntijohtaja"
-    at: 2027-03-15
-
-id: FN-SA-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.2"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: [sales]                           # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-03-15T12:00:00+02:00"
+x-company-id: FN-SA-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.2"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: [sales]                           # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

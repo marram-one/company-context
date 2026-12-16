@@ -3,7 +3,7 @@
 
 type: Reference                               # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Hinnat ja ehdot, luonnos"             # nimi, jolla ihmiset tiedoston tuntevat
-description: "LUONNOS. Hinnasto, joka tulee voimaan 1.4.2027, kun se on hyväksytty. Älä käytä tätä tiedostoa, vaan tiedostoa prices-and-terms.md."
+description: "Luonnos: hinnasto, joka tulee voimaan 1.4.2027, kun se on hyväksytty; älä käytä tätä tiedostoa, vaan tiedostoa prices-and-terms.md."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [hinnasto, luonnos]                     # hakusanat, samat sanat kuin sanastossa
 status: draft                                 # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,14 +13,13 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Hinnastoluonnos huhtikuu 2027
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:myyntijohtaja"
-  at: 2027-03-15
-
-id: OF-02                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "3.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-04-01                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+  at: "2027-03-15T12:00:00+02:00"
+x-company-id: OF-02                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "3.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-04-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

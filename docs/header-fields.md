@@ -19,17 +19,17 @@ sources:
     title: Brändiohje 2025
 generated:
   by: "human:markkinointijohtaja"
-  at: 2027-01-10
+  at: "2027-01-10T12:00:00+02:00"
 verified:
   - by: "human:toimitusjohtaja"
-    at: 2027-01-12
+    at: "2027-01-12T12:00:00+02:00"
 
-id: CO-02
-owner: Markkinointijohtaja
-version: "2.1"
-effective: 2027-01-12
-applies_to: all
-confidentiality: internal
+x-company-id: CO-02
+x-company-owner: Markkinointijohtaja
+x-company-version: "2.1"
+x-company-effective: 2027-01-12
+x-company-applies_to: all
+x-company-confidentiality: internal
 ---
 ```
 
@@ -41,7 +41,7 @@ Laajimmin kommentoitu esimerkki on [company-context/01-company/tone-of-voice.md]
 |---|---|---|---|
 | `type` | Kyllä | Tiedoston laji, katso alla | Tietää, lukeeko se sääntöä, työtapaa, hakutietoa vai lähdettä |
 | `title` | Suositeltu | Nimi, jolla ihmiset tiedoston tuntevat | Viittaa tiedostoon vastauksissaan |
-| `description` | Suositeltu | Yksi virke: mitä tiedostossa on ja milloin se luetaan | Päättää, avaako tiedoston |
+| `description` | Suositeltu | Yksi virke (OKF:n suositus): mitä tiedostossa on ja milloin se luetaan | Päättää, avaako tiedoston |
 | `tags` | Suositeltu | Hakusanat, samat sanat kuin sanastossa | Löytää tiedoston haulla |
 | `status` | Ei | `draft`, `stable` tai `deprecated` | Käyttää vain `stable`-tiedostoja |
 | `superseded_by` | Ei | Korvaavan tiedoston polku | Siirtyy korvaavaan tiedostoon |
@@ -52,14 +52,16 @@ Laajimmin kommentoitu esimerkki on [company-context/01-company/tone-of-voice.md]
 
 ## Yrityksen omat kentät
 
+Omat kentät alkavat etuliitteellä `x-company-`, koska OKF:n tulevat versiot eivät määrittele `x-`-alkuisia kenttiä. Näin omat kentät eivät koskaan törmää määrittelyn uusiin kenttiin. Voit korvata sanan `company` yrityksesi lyhyellä nimellä, kunhan teet sen kaikissa tiedostoissa.
+
 | Kenttä | Mitä siihen kirjoitetaan | Mihin tarpeeseen se vastaa |
 |---|---|---|
-| `id` | Lyhyt tunniste, katso alla | Laatujärjestelmän dokumentin tunnistus. Viittaus säilyy, vaikka tiedoston nimi vaihtuu. |
-| `owner` | Vastuuhenkilö roolina | Vastuu auditoinnissa ja se, kenelle aukot viedään |
-| `version` | Versionumero. Iso numero = sääntö muuttui, pieni = sanamuoto muuttui. | Muutosten hallinta |
-| `effective` | Päivä, josta versio on voimassa | Vastaus kysymykseen, mikä ohje oli voimassa tiettynä päivänä |
-| `applies_to` | `all` tai lista toiminnoista | Muutoksen vaikutusten arviointi |
-| `confidentiality` | `public`, `internal`, `confidential` tai `restricted` | Kuka ja mikä agentti saa lukea tiedostoa |
+| `x-company-id` | Lyhyt tunniste, katso alla | Laatujärjestelmän dokumentin tunnistus. Viittaus säilyy, vaikka tiedoston nimi vaihtuu. |
+| `x-company-owner` | Vastuuhenkilö roolina | Vastuu auditoinnissa ja se, kenelle aukot viedään |
+| `x-company-version` | Versionumero. Iso numero = sääntö muuttui, pieni = sanamuoto muuttui. | Muutosten hallinta |
+| `x-company-effective` | Päivä, josta versio on voimassa | Vastaus kysymykseen, mikä ohje oli voimassa tiettynä päivänä |
+| `x-company-applies_to` | `all` tai lista toiminnoista | Muutoksen vaikutusten arviointi |
+| `x-company-confidentiality` | `public`, `internal`, `confidential` tai `restricted` | Kuka ja mikä agentti saa lukea tiedostoa |
 
 ## Tiedostojen lajit
 

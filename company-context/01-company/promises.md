@@ -3,7 +3,7 @@
 
 type: Policy                                  # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Lupaukset"                            # nimi, jolla ihmiset tiedoston tuntevat
-description: "Mitä agentti saa luvata asiakkaalle, jälleenmyyjälle tai alihankkijalle ja mitä ei. Lue ennen kuin kerrot aikataulun, hinnan tai sen, mitä tuotteeseen kuuluu."
+description: "Mitä agentti saa luvata asiakkaalle, jälleenmyyjälle tai alihankkijalle ja mitä ei; lue ennen kuin kerrot aikataulun, hinnan tai sen, mitä tuotteeseen kuuluu."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [lupaukset, vasteaika, pilvipalvelu]    # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -15,17 +15,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Tuotteet ja palvelut
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:toimitusjohtaja"
-  at: 2027-03-10
+  at: "2027-03-10T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:toimitusjohtaja"
-    at: 2027-03-15
-
-id: CO-04                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Toimitusjohtaja                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "2.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-03-15T12:00:00+02:00"
+x-company-id: CO-04                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Toimitusjohtaja                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "2.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

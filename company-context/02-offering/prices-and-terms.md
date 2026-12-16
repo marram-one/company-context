@@ -3,7 +3,7 @@
 
 type: Reference                               # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Hinnat ja ehdot"                      # nimi, jolla ihmiset tiedoston tuntevat
-description: "Voimassa oleva hinnasto ja myyntiehdot 31.3.2027 asti. Lue, kun kerrot hinnan tai ehdon. Älä käytä luonnoshinnastoa."
+description: "Voimassa oleva hinnasto ja myyntiehdot 31.3.2027 asti; lue, kun kerrot hinnan tai ehdon; älä käytä luonnoshinnastoa."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [hinnasto, ehdot, takuu]                # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,17 +13,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Hinnasto lokakuu 2026
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:myyntijohtaja"
-  at: 2026-09-25
+  at: "2026-09-25T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:myyntijohtaja"
-    at: 2026-10-01
-
-id: OF-02                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "2.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2026-10-01                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2026-10-01T12:00:00+02:00"
+x-company-id: OF-02                                     # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Myyntijohtaja                          # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "2.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2026-10-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

@@ -21,7 +21,7 @@ Versio 0.3 julkaistiin marraskuussa 2026, ja määrittely siirtyi samalla omaan 
 | `log.md` on varattu muutoslokille, otsikot päivämäärinä uusin ensin, ei otsaketta | [company-context/log.md](../company-context/log.md) |
 | Tiedostot ilman otsaketta eivät ole käsitteitä, mutta ne saavat olla paketissa | Kansioiden `README.md`-tiedostot ovat ohjeita ihmisille |
 | Linkki, joka alkaa `/`-merkillä, luetaan paketin juuresta. Muut linkit luetaan tiedoston omasta kansiosta. | Otsakkeiden `sources`- ja `superseded_by`-kentät käyttävät `/`-alkuisia polkuja. Tekstin linkit ovat suhteellisia, jotta ne toimivat myös GitHubissa. |
-| Päivämäärät RFC 3339 -muodossa. Pelkkä päivä on sallittu ja tarkoittaa päivän alkua UTC-aikaa. | Pohjassa käytetään pelkkiä päiviä (VVVV-KK-PP) |
+| Päivämäärät RFC 3339 -muodossa. Pelkkä päivä on sallittu ja tarkoittaa päivän alkua UTC-aikaa. | Tarkistus- ja voimaantulopäivät ovat pelkkiä päiviä (VVVV-KK-PP). Kirjoitus- ja hyväksyntäajoissa on kellonaika ja aikavyöhyke, koska agentti vertaa niitä keskenään. |
 
 ## Kentät
 
@@ -38,7 +38,7 @@ OKF:n kentät:
 | `generated` | Vapaaehtoinen | Kuka kirjoitti version ja milloin |
 | `verified` | Vapaaehtoinen | Kuka hyväksyi ja milloin |
 
-Yrityksen omat kentät, jotka OKF sallii laajennuksina: `id`, `owner`, `version`, `effective`, `applies_to` ja `confidentiality`. Kenttien selitykset ovat tiedostossa [header-fields.md](header-fields.md).
+Yrityksen omat kentät ovat OKF:n sallimia laajennuksia, ja ne alkavat OKF:n suosituksen mukaisesti etuliitteellä `x-company-`: `x-company-id`, `x-company-owner`, `x-company-version`, `x-company-effective`, `x-company-applies_to` ja `x-company-confidentiality`. Kenttien selitykset ovat tiedostossa [header-fields.md](header-fields.md).
 
 ## Hyväksyntä ja muutos
 
@@ -52,7 +52,9 @@ Hyväksyjä merkitään muodossa `human:rooli`. OKF tuntee myös muodot `team:`,
 
 **Kartta index.md:n lisäksi.** OKF:n `index.md` luettelee kansion tiedostot. Pohjassa on lisäksi [00-MAP.md](../company-context/00-MAP.md), joka on järjestetty sen mukaan, mitä agentti tarvitsee, ja kertoo tiedostojen tilan. Agentti, joka tuntee OKF:n, voi käyttää kumpaa tahansa.
 
-**Omat kentät ilman etuliitettä.** OKF suosittelee, että omat kentät nimetään muodossa `x-tuottaja-nimi`, koska tulevat versiot eivät määrittele `x-`-alkuisia kenttiä. Pohjassa omat kentät ovat luettavuuden vuoksi ilman etuliitettä (`owner`, ei `x-marram-owner`). Jos OKF ottaa myöhemmin käyttöön samannimisen kentän, kentät nimetään uudelleen.
+**Omien kenttien etuliite.** OKF suosittelee, että omat kentät nimetään muodossa `x-tuottaja-nimi`, koska tulevat versiot eivät määrittele `x-`-alkuisia kenttiä. Pohjassa etuliite on `x-company-`. Sen voi korvata yrityksen lyhyellä nimellä.
+
+**Kuvaus yhtenä virkkeenä ja hyväksyntä kellonaikoineen.** Pohja noudattaa OKF:n suosituksia: `description` on yksi virke, ja `generated.at`- ja `verified.at`-kentissä on päivämäärä, kellonaika ja aikavyöhyke, koska agentti vertaa niitä keskenään.
 
 **Aloitustiedosto.** `00-START-HERE.md` ei ole OKF:n käsite. Se on pohjan tapa kertoa agentille, miten kansiota luetaan, ja se on tavallinen OKF-tiedosto (`type: Guide`).
 

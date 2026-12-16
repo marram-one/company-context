@@ -3,7 +3,7 @@
 
 type: Playbook                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Jälleenmyyjien pelikirja"             # nimi, jolla ihmiset tiedoston tuntevat
-description: "Miten jälleenmyyjien kysymyksiin vastataan ja mitä tietoja heille saa antaa. Lue, kun kysyjä on jälleenmyyjä."
+description: "Miten jälleenmyyjien kysymyksiin vastataan ja mitä tietoja heille saa antaa; lue, kun kysyjä on jälleenmyyjä."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [jälleenmyyjät, vienti]                 # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,17 +13,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Jälleenmyyjäsopimuksen malli 2026
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:vientipaallikko"
-  at: 2026-12-15
+  at: "2026-12-15T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:vientipaallikko"
-    at: 2026-12-20
-
-id: FN-DI-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Vientipäällikkö                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: [distributors]                    # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2026-12-20T12:00:00+02:00"
+x-company-id: FN-DI-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Vientipäällikkö                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: [distributors]                    # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

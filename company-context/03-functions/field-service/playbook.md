@@ -3,7 +3,7 @@
 
 type: Playbook                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Kalibroinnin ja huollon pelikirja"    # nimi, jolla ihmiset tiedoston tuntevat
-description: "Miten kalibrointi- ja huoltokäynti siirretään ja miten raportti kirjoitetaan asiakkaalle. Lue, kun käsittelet käyntiä tai kirjoitat raporttia."
+description: "Miten kalibrointi- ja huoltokäynti siirretään ja miten raportti kirjoitetaan asiakkaalle; lue, kun käsittelet käyntiä tai kirjoitat raporttia."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [huolto, kalibrointi, raportti]         # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -13,17 +13,16 @@ sources:                                      # mistä sisältö on koottu · /-
     title: Laatukäsikirja v6
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:huoltopaallikko"
-  at: 2026-12-15
+  at: "2026-12-15T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:huoltopaallikko"
-    at: 2026-12-20
-
-id: FN-FS-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Huoltopäällikkö                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: [field-service]                   # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2026-12-20T12:00:00+02:00"
+x-company-id: FN-FS-01                                  # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Huoltopäällikkö                        # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.0"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-01-01                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: [field-service]                   # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**

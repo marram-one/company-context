@@ -3,24 +3,23 @@
 
 type: Register                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Agenttirekisteri"                     # nimi, jolla ihmiset tiedoston tuntevat
-description: "Kaikki yrityksen agentit: tehtävä, rajapinta, vastuuhenkilö, työohjeen sijainti, mitä kukin lukee kansiosta ja kenellä on kopio. Lue, kun tiedosto muuttuu ja pitää tietää, kenen käytös muuttuu."
+description: "Kaikki yrityksen agentit: tehtävä, rajapinta, vastuuhenkilö, työohjeen sijainti, mitä kukin lukee kansiosta ja kenellä on kopio; lue, kun tiedosto muuttuu ja pitää tietää, kenen käytös muuttuu."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [agentit, rekisteri, kopiot]            # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
 stale_after: 2027-04-15                       # tarkista viimeistään tänä päivänä, muuten agentti varoittaa vanhasta tiedosta
 generated:                                    # kuka kirjoitti tämän version ja milloin
   by: "human:kansion-yllapitaja"
-  at: 2027-03-15
+  at: "2027-03-15T12:00:00+02:00"
 verified:                                     # kuka hyväksyi · hyväksyntä raukeaa, kun tiedostoa muutetaan
   - by: "human:kansion-yllapitaja"
-    at: 2027-03-15
-
-id: ROOT-03                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
-owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
-version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
-applies_to: all                               # oma kenttä · all tai lista toiminnoista
-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
+    at: "2027-03-15T12:00:00+02:00"
+x-company-id: ROOT-03                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
+x-company-owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
+x-company-version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
+x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
+x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
 ---
 
 > **Ohje · poista tämä laatikko, kun tiedosto on valmis**
