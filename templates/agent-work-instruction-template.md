@@ -40,10 +40,10 @@ Jos ohjeet ovat ristiriidassa, noudata yrityksen tasoa ja kerro ristiriidasta [k
 
 ## Uuden agentin seitsemän kysymystä
 
-1. Mitä yhteisiä tiedostoja agentti lukee, ja lukeeko se ne kansiosta vai kopiona?
-2. Mitä se saa luvata, ja mitä se ei saa luvata?
-3. Milloin se siirtää asian ihmiselle, ja kenelle?
-4. Saako se vastata "en tiedä"?
+1. Mihin käyttötilanteeseen agentti on tarkoitettu: suoraan, välilliseen, sisäiseen vai agenttien väliseen?
+2. Mitä yhteisiä tiedostoja agentti lukee, ja lukeeko se ne kansiosta vai kopiona?
+3. Mitä se saa luvata, ja mitä se ei saa luvata?
+4. Milloin se siirtää asian ihmiselle ja kenelle, ja saako se vastata "en tiedä"?
 5. Kuka siitä vastaa, ja kuka tarkistaa sen työn ensimmäisen kuukauden ajan?
 6. Onko sen omassa ohjeessa jotain, minkä paikka olisi yhteisessä kansiossa?
 7. Mitkä rajat on asetettu järjestelmään eikä vain ohjeeseen?
