@@ -3,7 +3,7 @@
 
 type: Register                                # pakollinen OKF-kenttä · Policy, Playbook, Reference, Register, Guide, Decision, Source, Example
 title: "Agenttirekisteri"                     # nimi, jolla ihmiset tiedoston tuntevat
-description: "Kaikki yrityksen agentit: tehtävä, rajapinta, vastuuhenkilö, työohjeen sijainti, mitä kukin lukee kansiosta ja kenellä on kopio; lue, kun tiedosto muuttuu ja pitää tietää, kenen käytös muuttuu."
+description: "Kaikki yrityksen agentit: tehtävä, käyttötilanne, rakentaja, vastuuhenkilö, työohjeen sijainti, mitä kukin lukee kansiosta ja kenellä on kopio; lue, kun tiedosto muuttuu ja pitää tietää, kenen käytös muuttuu."
 # ↑ yksi virke agentille: mitä tässä on ja milloin tämä luetaan
 tags: [agentit, rekisteri, kopiot]            # hakusanat, samat sanat kuin sanastossa
 status: stable                                # draft = ei käytössä · stable = käytössä · deprecated = korvattu
@@ -16,7 +16,7 @@ verified:                                     # kuka hyväksyi · hyväksyntä r
     at: "2027-03-15T12:00:00+02:00"
 x-company-id: ROOT-03                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
 x-company-owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
-x-company-version: "1.3"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-version: "1.4"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
 x-company-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
 x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
 x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
@@ -40,19 +40,20 @@ x-company-confidentiality: internal                     # oma kenttä · public,
 
 Kaikki tekoälyt, jotka tekevät yrityksessä työtä: ohjelmistojen sisäiset, toimittajien rakentamat, osastojen hankkimat ja itse rakennetut.
 
-**Rajapinta:** suora (toimii itse asiakkaan, jälleenmyyjän tai alihankkijan kanssa), välillinen (tuotos kulkee ihmisen kautta hänen nimissään) tai sisäinen (palvelee omia työntekijöitä).
+**Käyttötilanne:** suora (viestii yrityksen ulkopuolelle, esimerkiksi asiakkaalle, jälleenmyyjälle, alihankkijalle tai työnhakijalle), välillinen (tekee luonnoksen ihmiselle, joka vie sen eteenpäin omissa nimissään), sisäinen (palvelee omia työntekijöitä) tai agenttien välinen (palvelee toista agenttia tai järjestelmää, eikä sen tuotosta lue ihminen). Jos agentti toimii useammassa tilanteessa, kirjaa kaikki.
 
 ## Agentit
 
 > **Ohje.** Yksi rivi agenttia kohden. Kirjaa vastuuhenkilö roolina. Merkitse puutteet näkyviin: agentti ilman vastuuhenkilöä tai agentti, joka lukee kopiota, jota kukaan ei päivitä.
 
-| Agentti | Tehtävä | Rajapinta | Vastuuhenkilö | Työohje on | Lukee kansiosta | Kansiosta vai kopio |
-|---|---|---|---|---|---|---|
-| Tarjousagentti | Tekee tarjousluonnokset | Välillinen, myyjän kautta | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, tone-of-voice, products-and-services, prices-and-terms, sales/ | Kansiosta |
-| Tuotetuen chat | Vastaa asiakkaiden kysymyksiin | Suora, asiakkaat | Tuotetukipäällikkö | Tikettijärjestelmän asetuskenttä | glossary, tone-of-voice, promises, products-and-services, escalation, data-handling, customer-support/ | Kopio, päivitetään samana päivänä kuin lähde |
-| Vianetsintäagentti | Ehdottaa vian syitä laitteiden lokeista | Sisäinen | Tukiinsinööri, joka rakensi sen | Projektin ohje tekoälyavustajassa | glossary, customer-support/, 08-sources | Kansiosta |
-| Hankinnan agentti | Pyytää tarjouksia alihankkijoilta | Suora, alihankkijat | Hankintapäällikkö | Hankintajärjestelmä | authority-limits, quality-requirements, procurement/ | Ei vielä kytketty, pelikirja on luonnos |
-| Raporttiavustaja | Tiivistää huoltoraportit | Välillinen, teknikon kautta | PUUTTUU | Huoltojärjestelmän oma tekoälyominaisuus | Ei mitään | Ei kytketty. Löytyi kartoituksessa. |
+| Agentti | Tehtävä | Käyttötilanne | Rakentaja | Vastuuhenkilö | Työohje on | Lukee kansiosta | Kansiosta vai kopio |
+|---|---|---|---|---|---|---|---|
+| Tarjousagentti | Tekee tarjousluonnokset | Välillinen, myyjän kautta | Ohjelmistotalo | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, tone-of-voice, products-and-services, prices-and-terms, sales/ | Kansiosta |
+| Tuotetuen chat | Vastaa asiakkaiden kysymyksiin | Suora, asiakkaat | Tikettijärjestelmän toimittaja | Tuotetukipäällikkö | Tikettijärjestelmän asetuskenttä | glossary, tone-of-voice, promises, products-and-services, escalation, data-handling, customer-support/ | Kopio, päivitetään samana päivänä kuin lähde |
+| Vianetsintäagentti | Ehdottaa vian syitä laitteiden lokeista | Sisäinen | Tukiinsinööri itse | Tukiinsinööri | Projektin ohje tekoälyavustajassa | glossary, customer-support/, 08-sources | Kansiosta |
+| Hankinnan agentti | Pyytää tarjouksia alihankkijoilta | Suora, alihankkijat | Hankintajärjestelmän toimittaja | Hankintapäällikkö | Hankintajärjestelmä | authority-limits, quality-requirements, procurement/ | Ei vielä kytketty, pelikirja on luonnos |
+| Raporttiavustaja | Tiivistää huoltoraportit | Välillinen, teknikon kautta | Huoltojärjestelmän toimittaja (päivitys) | PUUTTUU | Huoltojärjestelmän oma tekoälyominaisuus | Ei mitään | Ei kytketty. Löytyi kartoituksessa. |
+| Tarjouksen tarkistaja | Tarkistaa tarjousagentin luonnoksen ennen myyjää | Agenttien välinen, tarjousagentin jälkeen | Ohjelmistotalo | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, authority-limits, glossary | Kansiosta |
 
 *Jatka tästä: jälleenmyyjäportaalin avustaja, käyntien uudelleenjärjestely, HR:n kysymysbotti, markkinoinnin tekstiagentti.*
 

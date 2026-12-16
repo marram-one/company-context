@@ -4,6 +4,7 @@ Uusin ylimpänä. Yksi otsikko päivää kohden ja yksi rivi jokaisesta muutokse
 
 ## 2027-03-15
 
+- `00-AGENT-REGISTER.md` 1.4: sarake Rajapinta on nyt Käyttötilanne, mukaan tuli agenttien välinen käyttö ja sarake Rakentaja. Hyväksyi kansion ylläpitäjä.
 - `02-offering/products-and-services.md` 3.0: pilvipalvelu siirtyy laitteen hinnasta erilliseksi vuositilaukseksi 1.4.2027 alkaen. Hyväksyi myyntijohtaja.
 - `01-company/promises.md` 2.0: pilvipalvelua ei luvata osaksi 1.4.2027 jälkeen ostettua laitetta. Hyväksyi toimitusjohtaja.
 - `02-offering/prices-and-terms-v3-draft.md` 3.0-luonnos: uusi hinnasto luonnoksena, ei käytössä.
