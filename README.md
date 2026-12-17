@@ -1,6 +1,6 @@
-# Perehdytä AI-agenttisi · yhteisen kontekstin avoin pohja
+# Company Context · yrityksen yhteisen kontekstin avoin pohja
 
-Suomenkielinen mallikansio yrityksen yhteiselle kontekstille Open Knowledge Format -muodossa (OKF 0.3). Se sisältää tiedot, säännöt ja periaatteet, joita kaikki yrityksen tekoälyagentit lukevat. Pohja kuuluu Marramin oppaaseen *Perehdytä AI-agenttisi* (2027).
+Suomenkielinen mallikansio yrityksen yhteiselle kontekstille Open Knowledge Format -muodossa (OKF 0.3). Se sisältää tiedot, säännöt ja periaatteet, joita kaikki yrityksen tekoälyagentit lukevat. Pohja kuuluu Marramin Company Context -kokonaisuuteen: kirja *Perehdytä AI-agenttisi* (2027), tämä pohja ja skillipaketti company-context-skills. Aihe on yrityksen kontekstin hallinta. Kirjan nimessä perehdyttäminen on kielikuva.
 
 Uusi työntekijä perehdytetään kerran, ja sen jälkeen hän tekee työtään talon yhteisen tiedon varassa. Agentin kanssa on sama. Tämä kansio on se yhteinen tieto, ja sitä ylläpidetään jatkuvasti.
 
@@ -24,6 +24,7 @@ company-context/               Itse kansio. Kopioi tämä yrityksellesi.
 
 docs/                          OKF, otsakkeen kentät, agenttien kytkeminen, ylläpito
 templates/                     Pohjat: sääntö, pelikirja, hakutieto, päätös, lähde, agentin työohje
+skills/                        Skillipaketti company-context-skills: kuusi skilliä, joilla kirjan vaiheet tehdään omalla tekoälyllä
 ```
 
 Jokaisessa kansiossa on `README.md` ihmiselle ja `index.md` agentille. GitHub näyttää README:n kansion etusivuna.
@@ -56,15 +57,20 @@ Pohja näyttää myös sen, mikä oikeassa kansiossa on kesken: luonnoksen voima
 
 Pohja antaa rakenteen ja ohjeet. Se ei kirjoita sisältöä, ratkaise vastuuhenkilöiden välisiä ristiriitoja, valmistele satasivuisia käyttöohjeita koneen luettaviksi eikä kytke toimittajien järjestelmiä. Työ on siinä, mitä tiedostoihin kirjoitetaan ja kuka sen hyväksyy.
 
+## Kirja ja skillit
+
+- Kirja *Perehdytä AI-agenttisi*: PDF, tekoälyversio ja verkkoversio osoitteessa marram.one/perehdyta-agenttisi.
+- Skillipaketti: kansio [skills/](skills/). Asennettavat zipit ovat ladattavassa paketissa company-context-skills-1.1.zip (marram.one/downloads/company-context-skills-1.1.zip). Aloita tiedostosta [skills/LUEMINUT.md](skills/LUEMINUT.md). Skillit vain lukevat ja luonnostelevat: ne eivät tee muutoksia muihin järjestelmiin.
+
 ## Lisenssi
 
 [CC BY 4.0](LICENSE). Saat käyttää, muokata ja jakaa pohjaa, myös kaupallisesti, kunhan mainitset alkuperän näin:
 
-> Perehdytä AI-agenttisi -pohja, Marram Oy (marram.one), CC BY 4.0
+> Company Context -pohja (Perehdytä AI-agenttisi), Marram Oy (marram.one), CC BY 4.0
 
 ## In English
 
-A Finnish reference bundle in Open Knowledge Format (OKF 0.3) for a company's shared context: one folder that all of a company's AI agents read, covering promises, authority limits, escalation, tone of voice, glossary, data handling, quality requirements, export control, offering, prices and function playbooks. Every file is also a guide: a fully commented OKF header, a fill-in box (purpose, sources, who to interview, common pitfalls) and short examples marked "continue here". Example content is a fictional Finnish measurement instrument manufacturer of about 90 people. File names and header fields are in English, content in Finnish. Built for SMEs of 30–150 people. Licensed CC BY 4.0.
+A Finnish reference bundle in Open Knowledge Format (OKF 0.3) for a company's shared context: one folder that all of a company's AI agents read, covering promises, authority limits, escalation, tone of voice, glossary, data handling, quality requirements, export control, offering, prices and function playbooks. Every file is also a guide: a fully commented OKF header, a fill-in box (purpose, sources, who to interview, common pitfalls) and short examples marked "continue here". Example content is a fictional Finnish measurement instrument manufacturer of about 90 people. File names and header fields are in English, content in Finnish. Built for SMEs of 30–150 people. Part of Marram's Company Context set: the book *Perehdytä AI-agenttisi*, this template and the skill package company-context-skills (folder `skills/`, read-only skills for Claude, ChatGPT and Microsoft Copilot). Licensed CC BY 4.0.
 
 ---
 

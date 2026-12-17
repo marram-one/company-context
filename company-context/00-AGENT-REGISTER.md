@@ -16,7 +16,7 @@ verified:                                     # kuka hyväksyi · hyväksyntä r
     at: "2027-03-15T12:00:00+02:00"
 x-company-id: ROOT-03                                   # oma kenttä · lyhyt tunniste, jolla ihmiset viittaavat tiedostoon
 x-company-owner: Kansion ylläpitäjä                     # oma kenttä · vastuuhenkilö roolina, ei nimenä
-x-company-version: "1.4"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
+x-company-version: "1.5"                                # oma kenttä · iso numero = sääntö muuttui, pieni = sanamuoto muuttui
 x-company-effective: 2027-03-15                         # oma kenttä · päivä, josta tämä versio on voimassa
 x-company-applies_to: all                               # oma kenttä · all tai lista toiminnoista
 x-company-confidentiality: internal                     # oma kenttä · public, internal, confidential tai restricted
@@ -44,16 +44,16 @@ Kaikki tekoälyt, jotka tekevät yrityksessä työtä: ohjelmistojen sisäiset, 
 
 ## Agentit
 
-> **Ohje.** Yksi rivi agenttia kohden. Kirjaa vastuuhenkilö roolina. Merkitse puutteet näkyviin: agentti ilman vastuuhenkilöä tai agentti, joka lukee kopiota, jota kukaan ei päivitä.
+> **Ohje.** Yksi rivi agenttia kohden. Anna jokaiselle tunniste (AG-001) ja pidä se, vaikka agentti nimettäisiin uudelleen tai poistettaisiin. Tila on käytössä, kokeilussa, tulossa tai poistettu. Kirjaa vastuuhenkilö roolina. Merkitse puutteet näkyviin: agentti ilman vastuuhenkilöä tai agentti, joka lukee kopiota, jota kukaan ei päivitä.
 
-| Agentti | Tehtävä | Käyttötilanne | Rakentaja | Vastuuhenkilö | Työohje on | Lukee kansiosta | Kansiosta vai kopio |
-|---|---|---|---|---|---|---|---|
-| Tarjousagentti | Tekee tarjousluonnokset | Välillinen, myyjän kautta | Ohjelmistotalo | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, tone-of-voice, products-and-services, prices-and-terms, sales/ | Kansiosta |
-| Tuotetuen chat | Vastaa asiakkaiden kysymyksiin | Suora, asiakkaat | Tikettijärjestelmän toimittaja | Tuotetukipäällikkö | Tikettijärjestelmän asetuskenttä | glossary, tone-of-voice, promises, products-and-services, escalation, data-handling, customer-support/ | Kopio, päivitetään samana päivänä kuin lähde |
-| Vianetsintäagentti | Ehdottaa vian syitä laitteiden lokeista | Sisäinen | Tukiinsinööri itse | Tukiinsinööri | Projektin ohje tekoälyavustajassa | glossary, customer-support/, 08-sources | Kansiosta |
-| Hankinnan agentti | Pyytää tarjouksia alihankkijoilta | Suora, alihankkijat | Hankintajärjestelmän toimittaja | Hankintapäällikkö | Hankintajärjestelmä | authority-limits, quality-requirements, procurement/ | Ei vielä kytketty, pelikirja on luonnos |
-| Raporttiavustaja | Tiivistää huoltoraportit | Välillinen, teknikon kautta | Huoltojärjestelmän toimittaja (päivitys) | PUUTTUU | Huoltojärjestelmän oma tekoälyominaisuus | Ei mitään | Ei kytketty. Löytyi kartoituksessa. |
-| Tarjouksen tarkistaja | Tarkistaa tarjousagentin luonnoksen ennen myyjää | Agenttien välinen, tarjousagentin jälkeen | Ohjelmistotalo | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, authority-limits, glossary | Kansiosta |
+| ID | Agentti | Tila | Tehtävä | Käyttötilanne | Rakentaja | Vastuuhenkilö | Työohje on | Lukee | Kansio vai kopio |
+|---|---|---|---|---|---|---|---|---|---|
+| AG-001 | Tarjousagentti | käytössä | Tekee tarjousluonnokset | Välillinen, myyjän kautta | Ohjelmistotalo | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, tone-of-voice, products-and-services, prices-and-terms, sales/ | Kansiosta |
+| AG-002 | Tuotetuen chat | käytössä | Vastaa asiakkaiden kysymyksiin | Suora, asiakkaat | Tikettijärjestelmän toimittaja | Tuotetukipäällikkö | Tikettijärjestelmän asetuskenttä | glossary, tone-of-voice, promises, products-and-services, escalation, data-handling, customer-support/ | Kopio, päivitetään samana päivänä kuin lähde |
+| AG-003 | Vianetsintäagentti | käytössä | Ehdottaa vian syitä laitteiden lokeista | Sisäinen | Tukiinsinööri itse | Tukiinsinööri | Projektin ohje tekoälyavustajassa | glossary, customer-support/, 08-sources | Kansiosta |
+| AG-004 | Hankinnan agentti | kokeilussa | Pyytää tarjouksia alihankkijoilta | Suora, alihankkijat | Hankintajärjestelmän toimittaja | Hankintapäällikkö | Hankintajärjestelmä | authority-limits, quality-requirements, procurement/ | Ei vielä kytketty, pelikirja on luonnos |
+| AG-005 | Raporttiavustaja | käytössä | Tiivistää huoltoraportit | Välillinen, teknikon kautta | Huoltojärjestelmän toimittaja (päivitys) | PUUTTUU | Huoltojärjestelmän oma tekoälyominaisuus | Ei mitään | Ei kytketty. Löytyi kartoituksessa. |
+| AG-006 | Tarjouksen tarkistaja | käytössä | Tarkistaa tarjousagentin luonnoksen ennen myyjää | Agenttien välinen, tarjousagentin jälkeen | Ohjelmistotalo | Myyntijohtaja | Skilli ohjelmistotalon ympäristössä | promises, authority-limits, glossary | Kansiosta |
 
 *Jatka tästä: jälleenmyyjäportaalin avustaja, käyntien uudelleenjärjestely, HR:n kysymysbotti, markkinoinnin tekstiagentti.*
 
